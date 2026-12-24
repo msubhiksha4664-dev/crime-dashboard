@@ -1,0 +1,2001 @@
+Case_ID,Date,State,District,Crime_Type,Victim_Gender,Victim_Age,Status
+C01872,30-01-2021,Delhi,South Delhi,Cybercrime,Female,42,Solved
+C01993,14-02-2021,Telangana,Hyderabad,Burglary,Male,17,Solved
+C00240,28-05-2021,Kerala,Kozhikode,Assault,Female,40,Pending
+C00874,05-10-2025,Karnataka,Mysuru,Cybercrime,Male,36,Solved
+C00638,10-04-2021,Maharashtra,Pune,Theft,Female,25,Solved
+C01591,15-05-2021,Kerala,Thiruvananthapuram,Robbery,Male,39,Solved
+C01050,27-01-2021,Telangana,Hyderabad,Assault,Male,24,Solved
+C00728,07-12-2023,Karnataka,Dakshina Kannada,Assault,Female,29,Solved
+C01678,08-01-2025,Kerala,Kozhikode,Burglary,Female,28,Solved
+C00250,02-05-2023,Telangana,Hyderabad,Assault,Female,31,Solved
+C01017,18-06-2025,Telangana,Warangal,Assault,Female,17,Solved
+C00910,01-11-2025,Delhi,New Delhi,Assault,Female,31,Pending
+C01142,08-05-2024,Maharashtra,Nagpur,Assault,Female,45,Pending
+C00577,10-03-2023,Kerala,Thiruvananthapuram,Assault,Male,22,Solved
+C01392,05-07-2025,Tamil Nadu,Madurai,Fraud,Male,41,Solved
+C00262,04-05-2025,Tamil Nadu,Chengalpattu,Burglary,Female,34,Solved
+C01964,22-04-2025,Kerala,Thiruvananthapuram,Burglary,Female,27,Solved
+C00908,21-06-2023,Kerala,Kozhikode,Cybercrime,Male,63,Pending
+C00219,09-08-2023,Maharashtra,Mumbai City,Theft,Female,34,Solved
+C00566,19-04-2021,Karnataka,Dakshina Kannada,Assault,Unknown,45,Solved
+C00277,15-07-2022,Kerala,Kozhikode,Fraud,Female,30,Solved
+C00982,30-01-2025,Karnataka,Mysuru,Burglary,Male,55,Pending
+C01397,27-05-2022,Karnataka,Dakshina Kannada,Assault,Male,59,Solved
+C00418,14-10-2024,Delhi,South Delhi,Burglary,Male,38,Solved
+C00963,07-02-2023,Kerala,Kozhikode,Fraud,Female,43,Solved
+C01709,21-12-2022,Delhi,New Delhi,Theft,Male,17,Solved
+C01384,20-04-2022,Maharashtra,Pune,Assault,Male,58,Solved
+C01089,30-04-2024,Karnataka,Dakshina Kannada,Fraud,Male,21,Solved
+C00087,10-07-2023,Delhi,South Delhi,Assault,Female,63,Solved
+C01895,30-11-2022,Tamil Nadu,Chengalpattu,Cybercrime,Male,59,Solved
+C00920,11-06-2023,Telangana,Warangal,Assault,Female,66,Solved
+C00369,30-03-2022,Delhi,South Delhi,Assault,Female,36,Pending
+C01273,02-03-2022,Telangana,Hyderabad,Theft,Male,44,Solved
+C01278,06-06-2022,Kerala,Ernakulam,Assault,Male,17,Pending
+C00999,10-01-2025,Telangana,Warangal,Burglary,Male,52,Pending
+C01643,07-08-2021,Maharashtra,Pune,Burglary,Male,49,Solved
+C01621,18-07-2022,Karnataka,Dakshina Kannada,Assault,Male,49,Solved
+C01141,10-08-2022,Karnataka,Bengaluru Urban,Theft,Male,62,Pending
+C01115,07-02-2021,Tamil Nadu,Madurai,Cybercrime,Male,15,Solved
+C01923,20-07-2022,Telangana,Warangal,Assault,Male,50,Solved
+C00251,09-02-2024,Delhi,New Delhi,Assault,Male,26,Solved
+C00175,30-08-2022,Tamil Nadu,Madurai,Assault,Female,57,Pending
+C01347,24-09-2025,Delhi,New Delhi,Theft,Female,60,Solved
+C01761,07-12-2022,Delhi,South Delhi,Fraud,Unknown,32,Solved
+C00732,17-05-2021,Maharashtra,Pune,Cybercrime,Male,34,Pending
+C01487,20-06-2024,Telangana,Warangal,Theft,Female,52,Solved
+C00831,18-09-2024,Delhi,New Delhi,Fraud,Male,19,Solved
+C01644,14-05-2023,Karnataka,Mysuru,Cybercrime,Female,47,Solved
+C00380,29-09-2022,Kerala,Ernakulam,Assault,Male,23,Pending
+C00289,03-11-2025,Tamil Nadu,Chengalpattu,Robbery,Female,17,Solved
+C00942,30-04-2023,Telangana,Hyderabad,Theft,Male,36,Solved
+C01038,11-02-2024,Tamil Nadu,Madurai,Assault,Female,29,Solved
+C01701,24-01-2023,Maharashtra,Mumbai City,Burglary,Male,51,Solved
+C00800,29-01-2021,Delhi,South Delhi,Assault,Male,42,Solved
+C00013,27-09-2022,Telangana,Warangal,Assault,Male,44,Solved
+C00191,18-06-2022,Kerala,Ernakulam,Cybercrime,Male,22,Pending
+C00601,19-03-2023,Maharashtra,Nagpur,Cybercrime,Male,36,Solved
+C00746,22-03-2021,Delhi,New Delhi,Murder,Male,56,Pending
+C01668,11-04-2025,Tamil Nadu,Chengalpattu,Assault,Male,58,Solved
+C01180,31-12-2025,Karnataka,Mysuru,Theft,Female,16,Solved
+C00686,02-02-2021,Kerala,Kozhikode,Assault,Female,34,Pending
+C01793,01-07-2022,Tamil Nadu,Madurai,Theft,Female,42,Pending
+C01239,14-09-2021,Delhi,New Delhi,Assault,Female,55,Solved
+C00065,04-11-2023,Maharashtra,Pune,Fraud,Female,30,Pending
+C00832,31-01-2022,Tamil Nadu,Chennai,Theft,Female,17,Solved
+C00490,06-02-2025,Kerala,Ernakulam,Theft,Male,27,Solved
+C01399,12-08-2024,Delhi,New Delhi,Cybercrime,Male,51,Pending
+C00926,10-09-2023,Tamil Nadu,Chennai,Kidnapping,Male,28,Solved
+C01227,16-09-2021,Maharashtra,Mumbai City,Cybercrime,Female,24,Solved
+C01988,09-10-2022,Karnataka,Bengaluru Urban,Fraud,Male,54,Solved
+C00811,25-01-2023,Telangana,Hyderabad,Theft,Female,28,Solved
+C01704,29-12-2023,Karnataka,Dakshina Kannada,Assault,Male,65,Solved
+C01888,14-09-2023,Maharashtra,Nagpur,Robbery,Female,65,Pending
+C01468,31-05-2025,Telangana,Hyderabad,Fraud,Female,19,Pending
+C01833,16-12-2025,Karnataka,Bengaluru Urban,Fraud,Female,42,Solved
+C01344,04-10-2022,Tamil Nadu,Madurai,Robbery,Female,53,Solved
+C01246,01-01-2022,Kerala,Kozhikode,Theft,Female,28,Pending
+C00540,11-07-2021,Telangana,Hyderabad,Assault,Female,33,Solved
+C01275,23-02-2023,Karnataka,Bengaluru Urban,Theft,Male,16,Solved
+C00701,27-10-2025,Kerala,Kozhikode,Murder,Female,33,Pending
+C00980,13-10-2022,Delhi,New Delhi,Fraud,Male,19,Pending
+C01897,10-03-2022,Delhi,New Delhi,Murder,Female,38,Pending
+C00091,17-09-2025,Tamil Nadu,Madurai,Theft,Female,55,Solved
+C01149,01-08-2021,Delhi,New Delhi,Assault,Other,38,Pending
+C01039,14-11-2025,Telangana,Warangal,Cybercrime,Female,28,Solved
+C01698,03-04-2023,Delhi,South Delhi,Robbery,Female,56,Solved
+C01305,08-10-2023,Telangana,Warangal,Cybercrime,Female,38,Pending
+C00493,09-01-2025,Telangana,Warangal,Assault,Male,33,Pending
+C00136,24-12-2024,Maharashtra,Pune,Theft,Unknown,35,Pending
+C01320,19-08-2021,Delhi,South Delhi,Burglary,Male,67,Solved
+C01558,21-12-2025,Delhi,New Delhi,Burglary,Female,48,Pending
+C01154,20-07-2021,Karnataka,Bengaluru Urban,Murder,Female,51,Pending
+C00806,02-04-2024,Tamil Nadu,Madurai,Assault,Female,27,Solved
+C01391,04-12-2024,Delhi,South Delhi,Theft,Female,67,Solved
+C00432,20-09-2025,Telangana,Warangal,Cybercrime,Female,9,Solved
+C01790,28-02-2022,Telangana,Warangal,Murder,Male,40,Solved
+C00978,31-01-2023,Delhi,New Delhi,Theft,Male,48,Pending
+C00584,15-01-2023,Maharashtra,Nagpur,Kidnapping,Male,55,Pending
+C00253,08-12-2022,Delhi,New Delhi,Fraud,Female,29,Solved
+C00745,26-04-2021,Maharashtra,Mumbai City,Cybercrime,Female,9,Pending
+C00365,10-05-2021,Delhi,South Delhi,Theft,Female,11,Solved
+C01438,19-12-2023,Maharashtra,Mumbai City,Burglary,Female,24,Pending
+C00647,24-04-2025,Karnataka,Bengaluru Urban,Theft,Male,19,Pending
+C00374,16-12-2024,Kerala,Ernakulam,Theft,Male,55,Solved
+C00131,06-06-2025,Maharashtra,Pune,Robbery,Female,20,Solved
+C01158,05-12-2022,Maharashtra,Mumbai City,Assault,Female,28,Solved
+C01541,09-11-2022,Tamil Nadu,Chengalpattu,Theft,Male,20,Solved
+C00525,21-09-2024,Karnataka,Mysuru,Burglary,Male,33,Solved
+C01904,11-04-2024,Telangana,Warangal,Assault,Male,13,Pending
+C00167,13-08-2022,Maharashtra,Mumbai City,Fraud,Female,25,Pending
+C00428,14-03-2023,Telangana,Hyderabad,Murder,Male,35,Solved
+C01083,07-05-2022,Maharashtra,Nagpur,Burglary,Male,21,Solved
+C01147,08-11-2022,Karnataka,Dakshina Kannada,Assault,Male,23,Pending
+C00420,20-01-2025,Tamil Nadu,Madurai,Burglary,Male,39,Pending
+C01008,06-03-2024,Telangana,Warangal,Theft,Male,38,Solved
+C01064,13-10-2022,Telangana,Warangal,Fraud,Male,49,Solved
+C00726,30-09-2022,Kerala,Kozhikode,Robbery,Male,15,Solved
+C01467,19-12-2025,Delhi,New Delhi,Assault,Female,30,Solved
+C00707,06-12-2025,Kerala,Thiruvananthapuram,Theft,Male,59,Solved
+C00426,20-08-2021,Telangana,Hyderabad,Cybercrime,Female,52,Solved
+C01987,18-06-2024,Delhi,New Delhi,Theft,Male,37,Solved
+C01973,11-03-2022,Kerala,Kozhikode,Burglary,Male,60,Solved
+C00271,24-10-2021,Kerala,Ernakulam,Assault,Female,42,Solved
+C01992,11-12-2023,Delhi,New Delhi,Theft,Female,17,Solved
+C01546,30-08-2021,Maharashtra,Pune,Burglary,Female,63,Solved
+C01186,13-03-2023,Karnataka,Bengaluru Urban,Assault,Female,36,Pending
+C01720,20-12-2023,Delhi,New Delhi,Burglary,Female,35,Solved
+C00876,11-10-2025,Tamil Nadu,Coimbatore,Robbery,Male,23,Pending
+C01912,22-01-2024,Delhi,New Delhi,Burglary,Female,24,Solved
+C00847,18-11-2023,Telangana,Warangal,Robbery,Female,36,Pending
+C00001,05-11-2021,Karnataka,Mysuru,Fraud,Male,38,Solved
+C00149,20-04-2023,Karnataka,Mysuru,Fraud,Male,14,Pending
+C00984,30-10-2023,Maharashtra,Mumbai City,Assault,Female,51,Solved
+C01161,03-06-2023,Tamil Nadu,Madurai,Theft,Female,71,Solved
+C00139,18-05-2022,Kerala,Ernakulam,Theft,Female,40,Solved
+C01751,12-03-2025,Tamil Nadu,Madurai,Assault,Male,14,Pending
+C00567,17-08-2025,Maharashtra,Nagpur,Cybercrime,Female,28,Pending
+C00010,04-12-2021,Maharashtra,Pune,Theft,Male,13,Solved
+C00936,28-01-2021,Tamil Nadu,Madurai,Burglary,Female,55,Solved
+C00662,05-09-2024,Kerala,Ernakulam,Burglary,Female,28,Solved
+C01150,01-01-2024,Karnataka,Bengaluru Urban,Theft,Female,46,Solved
+C01390,17-03-2022,Karnataka,Mysuru,Murder,Male,26,Solved
+C01375,06-08-2021,Tamil Nadu,Chengalpattu,Robbery,Female,67,Solved
+C00959,19-08-2024,Delhi,New Delhi,Cybercrime,Female,17,Pending
+C01134,20-12-2023,Telangana,Warangal,Murder,Male,60,Pending
+C00862,14-10-2022,Delhi,South Delhi,Murder,Female,66,Solved
+C01202,05-06-2021,Karnataka,Bengaluru Urban,Theft,Male,24,Pending
+C01713,07-07-2023,Telangana,Hyderabad,Fraud,Female,32,Pending
+C00026,08-09-2023,Karnataka,Dakshina Kannada,Theft,Male,66,Unknown
+C01828,14-02-2024,Tamil Nadu,Chengalpattu,Theft,Male,59,Solved
+C01116,26-08-2022,Karnataka,Dakshina Kannada,Murder,Male,22,Pending
+C00571,19-08-2025,Karnataka,Mysuru,Assault,Male,43,Pending
+C00846,16-05-2022,Maharashtra,Nagpur,Theft,Male,29,Pending
+C00642,27-10-2023,Tamil Nadu,Chennai,Fraud,Female,42,Solved
+C01856,27-11-2021,Delhi,South Delhi,Theft,Male,19,Solved
+C01953,07-08-2025,Telangana,Hyderabad,Fraud,Male,53,Pending
+C01547,27-08-2021,Telangana,Warangal,Fraud,Male,45,Pending
+C01948,01-06-2023,Tamil Nadu,Chengalpattu,Assault,Male,25,Pending
+C01754,01-12-2025,Telangana,Warangal,Assault,Female,42,Solved
+C00585,12-02-2023,Delhi,South Delhi,Assault,Male,21,Solved
+C00054,22-06-2023,Maharashtra,Nagpur,Theft,Male,42,Solved
+C01812,27-07-2023,Maharashtra,Mumbai City,Burglary,Female,22,Solved
+C01785,10-02-2024,Maharashtra,Pune,Theft,Male,27,Solved
+C00797,29-10-2022,Maharashtra,Pune,Assault,Male,35,Solved
+C01063,05-04-2022,Telangana,Hyderabad,Assault,Male,23,Solved
+C00626,18-12-2023,Tamil Nadu,Madurai,Burglary,Male,26,Solved
+C00803,26-09-2025,Tamil Nadu,Madurai,Assault,Female,39,Pending
+C00930,04-11-2025,Kerala,Ernakulam,Theft,Female,36,Solved
+C00592,17-04-2024,Tamil Nadu,Madurai,Kidnapping,Female,31,Pending
+C01532,21-10-2022,Delhi,New Delhi,Burglary,Female,34,Pending
+C01716,23-07-2021,Kerala,Ernakulam,Theft,Female,40,Solved
+C00021,15-03-2023,Delhi,South Delhi,Assault,Male,42,Solved
+C01483,18-12-2023,Telangana,Hyderabad,Fraud,Male,34,Solved
+C00823,06-02-2022,Delhi,South Delhi,Theft,Female,39,Solved
+C01316,15-02-2024,Telangana,Hyderabad,Assault,Male,14,Pending
+C00401,03-08-2023,Delhi,South Delhi,Cybercrime,Male,28,Solved
+C01834,09-04-2025,Kerala,Kozhikode,Assault,Male,30,Solved
+C00038,27-10-2021,Telangana,Warangal,Fraud,Male,38,Solved
+C00824,08-10-2021,Kerala,Thiruvananthapuram,Assault,Female,39,Solved
+C00890,25-01-2023,Delhi,New Delhi,Theft,Female,19,Solved
+C01484,04-06-2023,Kerala,Ernakulam,Assault,Female,68,Pending
+C00709,03-04-2025,Telangana,Warangal,Assault,Female,46,Solved
+C00059,21-06-2021,Karnataka,Dakshina Kannada,Cybercrime,Male,57,Solved
+C00416,28-05-2021,Karnataka,Dakshina Kannada,Theft,Female,59,Solved
+C00839,07-06-2022,Karnataka,Dakshina Kannada,Theft,Male,21,Solved
+C01242,14-05-2022,Maharashtra,Nagpur,Burglary,Male,46,Solved
+C01291,19-08-2022,Kerala,Thiruvananthapuram,Kidnapping,Male,15,Solved
+C01763,20-06-2023,Maharashtra,Pune,Assault,Female,38,Solved
+C01849,24-11-2021,Delhi,New Delhi,Kidnapping,Male,21,Pending
+C01719,23-09-2023,Telangana,Warangal,Theft,Male,26,Solved
+C01232,25-09-2022,Karnataka,Mysuru,Cybercrime,Female,62,Pending
+C01607,20-10-2024,Karnataka,Dakshina Kannada,Assault,Male,25,Solved
+C00137,12-03-2025,Kerala,Kozhikode,Cybercrime,Female,20,Pending
+C01885,01-11-2025,Karnataka,Mysuru,Assault,Male,71,Solved
+C00294,13-03-2025,Telangana,Warangal,Burglary,Male,43,Solved
+C01925,25-04-2024,Maharashtra,Nagpur,Cybercrime,Male,60,Solved
+C00186,23-05-2025,Telangana,Warangal,Fraud,Male,55,Pending
+C00790,31-01-2022,Tamil Nadu,Coimbatore,Theft,Female,21,Solved
+C01314,18-09-2022,Delhi,New Delhi,Cybercrime,Male,42,Solved
+C01326,21-08-2022,Maharashtra,Pune,Fraud,Female,58,Solved
+C01044,12-05-2025,Maharashtra,Mumbai City,Fraud,Male,45,Solved
+C00079,25-06-2022,Maharashtra,Mumbai City,Assault,Male,64,Pending
+C01123,27-08-2024,Karnataka,Bengaluru Urban,Robbery,Male,43,Solved
+C01216,11-12-2025,Tamil Nadu,Coimbatore,Assault,Female,35,Solved
+C00855,21-08-2022,Maharashtra,Mumbai City,Robbery,Female,35,Solved
+C01014,24-03-2023,Tamil Nadu,Madurai,Theft,Female,33,Solved
+C01517,03-08-2024,Tamil Nadu,Madurai,Assault,Female,21,Solved
+C01683,30-10-2024,Kerala,Ernakulam,Burglary,Male,37,Pending
+C00204,19-08-2023,Karnataka,Dakshina Kannada,Theft,Female,47,Pending
+C00538,13-06-2022,Karnataka,Mysuru,Burglary,Male,65,Solved
+C01408,23-11-2023,Telangana,Warangal,Cybercrime,Male,12,Solved
+C01177,17-06-2023,Telangana,Warangal,Kidnapping,Female,62,Pending
+C01255,31-05-2025,Kerala,Ernakulam,Fraud,Female,18,Solved
+C00248,05-01-2022,Tamil Nadu,Unknown,Fraud,Male,41,Pending
+C00463,11-10-2022,Tamil Nadu,Madurai,Theft,Female,47,Solved
+C01235,06-10-2022,Tamil Nadu,Chengalpattu,Assault,Male,23,Solved
+C00106,05-10-2025,Karnataka,Bengaluru Urban,Theft,Male,50,Pending
+C01635,10-09-2022,Telangana,Warangal,Burglary,Female,23,Pending
+C01067,29-01-2025,Kerala,Ernakulam,Murder,Male,46,Unknown
+C01056,22-12-2025,Kerala,Ernakulam,Theft,Female,26,Solved
+C00501,11-07-2024,Tamil Nadu,Coimbatore,Robbery,Unknown,27,Pending
+C00076,10-03-2024,Delhi,New Delhi,Cybercrime,Female,59,Pending
+C00576,12-07-2025,Delhi,New Delhi,Theft,Female,13,Pending
+C01956,25-05-2023,Maharashtra,Nagpur,Theft,Female,36,Pending
+C00948,20-06-2023,Delhi,New Delhi,Theft,Female,32,Solved
+C00901,01-06-2025,Delhi,New Delhi,Fraud,Female,36,Solved
+C01606,19-08-2021,Telangana,Hyderabad,Assault,Female,27,Solved
+C01594,26-11-2021,Karnataka,Mysuru,Assault,Female,61,Solved
+C00427,02-02-2024,Delhi,New Delhi,Burglary,Female,37,Solved
+C00039,26-06-2025,Tamil Nadu,Chennai,Burglary,Female,33,Pending
+C00023,04-01-2024,Kerala,Ernakulam,Murder,Female,16,Solved
+C00788,04-02-2021,Karnataka,Mysuru,Cybercrime,Male,53,Solved
+C01994,18-02-2022,Kerala,Thiruvananthapuram,Cybercrime,Male,61,Solved
+C01622,10-10-2025,Tamil Nadu,Chengalpattu,Fraud,Female,33,Pending
+C00447,05-05-2025,Kerala,Thiruvananthapuram,Fraud,Female,31,Solved
+C00274,12-04-2024,Karnataka,Mysuru,Kidnapping,Male,32,Solved
+C01762,08-07-2023,Tamil Nadu,Coimbatore,Robbery,Male,42,Solved
+C00363,10-07-2025,Maharashtra,Mumbai City,Fraud,Female,40,Solved
+C01236,25-01-2021,Maharashtra,Nagpur,Burglary,Male,17,Pending
+C00319,26-03-2024,Telangana,Warangal,Burglary,Female,18,Pending
+C01708,29-02-2024,Delhi,South Delhi,Theft,Male,44,Solved
+C01162,02-08-2024,Tamil Nadu,Coimbatore,Theft,Male,34,Unknown
+C01549,01-05-2023,Maharashtra,Mumbai City,Kidnapping,Female,33,Solved
+C01753,03-03-2025,Tamil Nadu,Madurai,Fraud,Female,41,Solved
+C00927,30-06-2025,Telangana,Hyderabad,Theft,Female,60,Solved
+C01808,09-08-2024,Maharashtra,Mumbai City,Theft,Female,36,Solved
+C00569,07-05-2022,Kerala,Ernakulam,Burglary,Female,58,Solved
+C01493,22-09-2022,Tamil Nadu,Chengalpattu,Robbery,Male,31,Pending
+C00283,05-04-2023,Karnataka,Dakshina Kannada,Cybercrime,Male,62,Solved
+C00854,23-02-2023,Tamil Nadu,Chengalpattu,Theft,Male,63,Solved
+C00232,16-12-2023,Maharashtra,Mumbai City,Kidnapping,Female,35,Solved
+C00335,29-01-2024,Kerala,Kozhikode,Assault,Female,28,Solved
+C01909,17-01-2024,Delhi,New Delhi,Murder,Male,69,Solved
+C01875,14-07-2021,Karnataka,Bengaluru Urban,Theft,Female,36,Solved
+C00703,26-06-2025,Karnataka,Bengaluru Urban,Assault,Male,50,Pending
+C00347,13-01-2022,Karnataka,Dakshina Kannada,Assault,Male,40,Solved
+C01021,16-11-2021,Telangana,Warangal,Assault,Male,29,Pending
+C01293,24-12-2025,Telangana,Warangal,Burglary,Female,39,Solved
+C01078,09-03-2022,Telangana,Warangal,Assault,Female,24,Solved
+C00533,28-06-2025,Telangana,Hyderabad,Burglary,Female,45,Solved
+C01099,07-04-2023,Karnataka,Mysuru,Kidnapping,Male,31,Solved
+C01264,13-12-2024,Delhi,South Delhi,Theft,Male,39,Pending
+C00661,10-11-2025,Telangana,Hyderabad,Fraud,Female,44,Pending
+C00644,21-12-2024,Tamil Nadu,Coimbatore,Fraud,Female,41,Solved
+C00263,01-05-2024,Maharashtra,Nagpur,Kidnapping,Female,22,Pending
+C01447,10-12-2021,Delhi,New Delhi,Assault,Male,31,Solved
+C00102,06-07-2021,Delhi,South Delhi,Theft,Male,39,Pending
+C01677,23-05-2024,Telangana,Hyderabad,Burglary,Male,19,Solved
+C00807,20-03-2024,Kerala,Kozhikode,Burglary,Male,62,Solved
+C00594,11-01-2023,Karnataka,Mysuru,Assault,Female,35,Solved
+C00578,12-12-2025,Delhi,South Delhi,Assault,Male,58,Pending
+C01649,08-07-2024,Maharashtra,Nagpur,Burglary,Male,31,Solved
+C00519,21-04-2022,Telangana,Hyderabad,Assault,Male,45,Solved
+C00951,09-08-2025,Karnataka,Mysuru,Assault,Female,29,Pending
+C00826,15-10-2021,Tamil Nadu,Chengalpattu,Burglary,Female,31,Solved
+C01498,23-05-2024,Maharashtra,Nagpur,Theft,Female,63,Solved
+C00349,24-05-2023,Kerala,Ernakulam,Theft,Male,60,Solved
+C01861,05-07-2021,Delhi,South Delhi,Theft,Male,73,Solved
+C01179,03-10-2022,Maharashtra,Nagpur,Theft,Female,38,Solved
+C01164,26-10-2022,Kerala,Thiruvananthapuram,Cybercrime,Male,18,Solved
+C00458,22-09-2021,Tamil Nadu,Unknown,Theft,Female,58,Solved
+C01718,02-08-2025,Delhi,New Delhi,Assault,Male,40,Solved
+C01214,25-06-2022,Telangana,Warangal,Fraud,Male,36,Solved
+C01338,22-09-2024,Kerala,Thiruvananthapuram,Theft,Other,39,Pending
+C01796,16-01-2025,Delhi,South Delhi,Fraud,Male,47,Solved
+C00421,06-09-2024,Maharashtra,Nagpur,Theft,Female,38,Solved
+C00473,26-07-2024,Kerala,Thiruvananthapuram,Robbery,Male,24,Pending
+C01429,12-02-2021,Tamil Nadu,Chennai,Theft,Male,66,Pending
+C00177,16-11-2023,Maharashtra,Pune,Robbery,Male,25,Solved
+C01941,18-02-2022,Kerala,Thiruvananthapuram,Theft,Female,65,Solved
+C01006,19-07-2021,Karnataka,Bengaluru Urban,Cybercrime,Female,54,Pending
+C01070,01-03-2022,Maharashtra,Nagpur,Cybercrime,Male,12,Solved
+C01926,18-08-2023,Telangana,Warangal,Burglary,Female,38,Pending
+C01584,12-10-2024,Maharashtra,Pune,Burglary,Female,34,Solved
+C00008,06-09-2022,Karnataka,Bengaluru Urban,Cybercrime,Female,26,Solved
+C01811,16-12-2021,Karnataka,Mysuru,Theft,Female,16,Unknown
+C01869,13-09-2023,Tamil Nadu,Chengalpattu,Burglary,Female,54,Solved
+C01266,26-12-2024,Maharashtra,Mumbai City,Robbery,Female,25,Solved
+C01758,02-03-2023,Delhi,South Delhi,Theft,Male,41,Solved
+C00268,03-10-2024,Maharashtra,Pune,Robbery,Male,12,Solved
+C00466,23-03-2024,Delhi,South Delhi,Theft,Female,53,Solved
+C01272,16-11-2025,Kerala,Thiruvananthapuram,Theft,Female,42,Solved
+C01553,07-07-2021,Telangana,Warangal,Robbery,Female,32,Solved
+C00563,16-10-2023,Tamil Nadu,Madurai,Robbery,Female,43,Solved
+C00691,07-03-2021,Karnataka,Mysuru,Theft,Male,46,Solved
+C00009,11-10-2023,Delhi,South Delhi,Fraud,Male,71,Solved
+C00776,24-07-2024,Kerala,Ernakulam,Assault,Male,40,Solved
+C00489,26-12-2022,Delhi,South Delhi,Murder,Male,69,Pending
+C00986,24-10-2022,Tamil Nadu,Chennai,Burglary,Other,24,Solved
+C00174,08-01-2023,Kerala,Thiruvananthapuram,Cybercrime,Male,23,Pending
+C01574,12-10-2022,Maharashtra,Pune,Fraud,Female,33,Solved
+C00793,23-03-2021,Kerala,Kozhikode,Burglary,Female,33,Solved
+C00921,16-11-2021,Tamil Nadu,Chengalpattu,Theft,Female,29,Solved
+C01118,13-09-2022,Kerala,Thiruvananthapuram,Theft,Male,26,Solved
+C01798,29-10-2021,Tamil Nadu,Coimbatore,Assault,Female,28,Solved
+C01632,01-07-2022,Telangana,Warangal,Robbery,Female,44,Pending
+C01250,11-02-2021,Kerala,Kozhikode,Theft,Female,36,Pending
+C00559,24-12-2021,Telangana,Warangal,Assault,Female,35,Pending
+C01418,25-07-2024,Tamil Nadu,Madurai,Burglary,Female,23,Pending
+C00608,14-07-2022,Delhi,New Delhi,Robbery,Male,31,Solved
+C01503,23-02-2025,Telangana,Warangal,Assault,Female,31,Pending
+C01822,02-01-2021,Kerala,Kozhikode,Burglary,Female,36,Pending
+C00436,21-08-2021,Maharashtra,Mumbai City,Burglary,Male,27,Solved
+C00515,28-01-2022,Delhi,South Delhi,Theft,Male,57,Solved
+C01807,30-07-2023,Maharashtra,Nagpur,Theft,Male,56,Solved
+C01297,07-05-2023,Telangana,Warangal,Assault,Female,27,Pending
+C00575,19-11-2022,Karnataka,Bengaluru Urban,Kidnapping,Male,59,Solved
+C00104,18-10-2023,Tamil Nadu,Madurai,Burglary,Male,45,Solved
+C00581,13-02-2025,Delhi,South Delhi,Theft,Female,26,Solved
+C01940,23-10-2023,Tamil Nadu,Coimbatore,Assault,Male,43,Solved
+C01431,10-05-2025,Karnataka,Mysuru,Theft,Male,37,Solved
+C00539,13-03-2023,Kerala,Ernakulam,Assault,Male,28,Solved
+C00837,19-11-2025,Karnataka,Dakshina Kannada,Theft,Male,15,Solved
+C01924,26-08-2022,Telangana,Hyderabad,Theft,Male,51,Solved
+C01906,02-10-2025,Kerala,Ernakulam,Cybercrime,Male,25,Pending
+C00589,22-06-2021,Telangana,Warangal,Burglary,Female,31,Pending
+C00151,31-01-2025,Maharashtra,Pune,Theft,Male,60,Solved
+C00655,16-06-2025,Karnataka,Bengaluru Urban,Burglary,Male,54,Solved
+C00784,19-10-2024,Delhi,New Delhi,Assault,Female,38,Solved
+C01542,06-03-2021,Tamil Nadu,Madurai,Theft,Male,63,Solved
+C00821,15-07-2024,Tamil Nadu,Chengalpattu,Burglary,Female,34,Solved
+C01331,18-01-2024,Tamil Nadu,Chengalpattu,Assault,Male,18,Solved
+C00983,24-12-2021,Tamil Nadu,Chengalpattu,Theft,Male,10,Solved
+C01330,12-01-2022,Maharashtra,Nagpur,Fraud,Female,34,Solved
+C00353,21-03-2024,Delhi,New Delhi,Cybercrime,Female,36,Solved
+C00892,16-07-2022,Delhi,South Delhi,Cybercrime,Female,47,Pending
+C01317,30-11-2025,Delhi,South Delhi,Theft,Female,50,Solved
+C00500,12-05-2021,Telangana,Warangal,Kidnapping,Male,44,Pending
+C01837,12-06-2022,Telangana,Warangal,Burglary,Female,25,Solved
+C01972,19-06-2022,Tamil Nadu,Chennai,Theft,Female,22,Pending
+C00656,22-11-2022,Telangana,Warangal,Theft,Male,34,Solved
+C00397,09-07-2021,Maharashtra,Mumbai City,Fraud,Male,45,Solved
+C00535,17-02-2022,Tamil Nadu,Chennai,Murder,Male,44,Solved
+C01693,03-12-2022,Delhi,South Delhi,Assault,Male,31,Solved
+C00205,06-08-2025,Delhi,South Delhi,Theft,Male,24,Pending
+C01165,24-02-2024,Maharashtra,Pune,Theft,Female,44,Solved
+C01441,12-01-2023,Maharashtra,Mumbai City,Cybercrime,Male,40,Solved
+C00989,19-04-2023,Karnataka,Dakshina Kannada,Murder,Male,37,Unknown
+C01160,24-12-2021,Telangana,Hyderabad,Kidnapping,Male,55,Solved
+C01252,16-04-2025,Maharashtra,Pune,Theft,Male,21,Solved
+C01772,08-04-2022,Delhi,New Delhi,Fraud,Male,35,Solved
+C00516,17-02-2023,Maharashtra,Pune,Burglary,Male,60,Pending
+C01536,06-11-2024,Kerala,Kozhikode,Assault,Unknown,18,Pending
+C00226,20-03-2021,Tamil Nadu,Madurai,Burglary,Male,51,Pending
+C00433,03-02-2023,Kerala,Kozhikode,Fraud,Female,47,Solved
+C01750,06-11-2024,Karnataka,Dakshina Kannada,Burglary,Male,46,Solved
+C00725,19-08-2022,Delhi,New Delhi,Fraud,Female,41,Pending
+C01288,24-02-2024,Karnataka,Dakshina Kannada,Fraud,Male,49,Pending
+C01156,28-11-2022,Delhi,South Delhi,Fraud,Female,32,Solved
+C01253,31-01-2023,Telangana,Hyderabad,Assault,Unknown,42,Solved
+C00665,18-04-2023,Maharashtra,Nagpur,Fraud,Male,48,Solved
+C01637,24-09-2022,Kerala,Kozhikode,Robbery,Male,30,Pending
+C01421,23-08-2021,Kerala,Thiruvananthapuram,Burglary,Male,26,Solved
+C00212,01-05-2024,Delhi,New Delhi,Assault,Male,22,Pending
+C00147,21-02-2022,Tamil Nadu,Chennai,Cybercrime,Female,15,Solved
+C00565,04-07-2025,Kerala,Thiruvananthapuram,Fraud,Female,20,Pending
+C00791,14-06-2023,Tamil Nadu,Madurai,Theft,Female,61,Solved
+C00029,15-05-2025,Delhi,South Delhi,Fraud,Female,51,Pending
+C01195,18-08-2021,Tamil Nadu,Coimbatore,Fraud,Female,55,Solved
+C00828,28-02-2024,Karnataka,Dakshina Kannada,Fraud,Male,63,Solved
+C00002,06-11-2023,Tamil Nadu,Coimbatore,Theft,Male,16,Solved
+C00678,27-05-2021,Tamil Nadu,Coimbatore,Burglary,Male,41,Pending
+C01939,06-12-2022,Tamil Nadu,Coimbatore,Theft,Male,40,Solved
+C00051,03-06-2022,Kerala,Ernakulam,Murder,Male,66,Solved
+C00857,03-04-2021,Telangana,Hyderabad,Theft,Male,15,Solved
+C00767,30-12-2024,Telangana,Hyderabad,Burglary,Female,39,Solved
+C01010,19-04-2025,Karnataka,Bengaluru Urban,Assault,Male,27,Pending
+C01366,29-06-2021,Tamil Nadu,Chennai,Fraud,Male,17,Pending
+C00403,27-11-2021,Tamil Nadu,Madurai,Assault,Female,28,Solved
+C01034,12-09-2021,Kerala,Ernakulam,Theft,Male,57,Solved
+C00544,14-10-2021,Kerala,Thiruvananthapuram,Theft,Female,55,Solved
+C00214,16-11-2022,Kerala,Thiruvananthapuram,Fraud,Female,37,Solved
+C01058,03-09-2023,Delhi,New Delhi,Theft,Male,17,Solved
+C01731,13-04-2025,Telangana,Hyderabad,Theft,Male,46,Solved
+C01157,23-06-2021,Kerala,Ernakulam,Burglary,Female,15,Pending
+C00375,15-08-2023,Maharashtra,Mumbai City,Theft,Male,47,Solved
+C00622,11-03-2025,Telangana,Warangal,Burglary,Female,39,Solved
+C01009,27-12-2025,Karnataka,Bengaluru Urban,Theft,Female,44,Solved
+C00216,26-11-2021,Karnataka,Bengaluru Urban,Assault,Male,70,Pending
+C00794,24-03-2025,Telangana,Hyderabad,Burglary,Female,13,Solved
+C01538,07-07-2021,Karnataka,Bengaluru Urban,Theft,Female,66,Pending
+C00604,29-09-2024,Delhi,New Delhi,Burglary,Male,40,Solved
+C01914,27-09-2023,Telangana,Warangal,Burglary,Female,36,Solved
+C01041,29-07-2025,Karnataka,Dakshina Kannada,Kidnapping,Male,72,Solved
+C00976,26-11-2021,Maharashtra,Mumbai City,Theft,Female,51,Solved
+C00557,21-09-2024,Tamil Nadu,Coimbatore,Theft,Female,51,Pending
+C01190,05-11-2025,Tamil Nadu,Chennai,Fraud,Female,24,Pending
+C00279,28-04-2021,Delhi,South Delhi,Assault,Male,26,Pending
+C01183,24-11-2023,Telangana,Hyderabad,Assault,Male,45,Solved
+C01646,25-04-2025,Maharashtra,Pune,Burglary,Male,46,Solved
+C01618,31-07-2021,Tamil Nadu,Chennai,Assault,Female,36,Pending
+C01478,01-03-2023,Karnataka,Mysuru,Fraud,Male,36,Solved
+C00011,19-03-2024,Delhi,South Delhi,Assault,Male,36,Pending
+C00124,24-02-2024,Tamil Nadu,Coimbatore,Assault,Female,29,Pending
+C00209,24-02-2024,Telangana,Hyderabad,Burglary,Male,32,Solved
+C00169,05-06-2022,Kerala,Kozhikode,Murder,Male,40,Solved
+C01335,22-08-2023,Telangana,Warangal,Cybercrime,Female,50,Solved
+C00960,09-01-2023,Kerala,Thiruvananthapuram,Fraud,Female,32,Solved
+C00731,20-12-2023,Maharashtra,Pune,Cybercrime,Male,16,Solved
+C00636,04-05-2022,Telangana,Hyderabad,Theft,Female,49,Solved
+C00223,05-12-2024,Telangana,Hyderabad,Robbery,Male,32,Pending
+C00894,05-05-2023,Kerala,Ernakulam,Murder,Male,32,Solved
+C01981,25-02-2023,Karnataka,Bengaluru Urban,Burglary,Male,30,Solved
+C01883,05-01-2021,Kerala,Kozhikode,Assault,Female,32,Solved
+C01554,21-04-2021,Maharashtra,Pune,Cybercrime,Female,35,Pending
+C00672,19-06-2025,Kerala,Ernakulam,Assault,Male,50,Solved
+C00764,08-02-2025,Delhi,New Delhi,Burglary,Unknown,9,Pending
+C00050,13-09-2022,Telangana,Hyderabad,Robbery,Male,47,Solved
+C01917,04-08-2025,Kerala,Kozhikode,Theft,Female,25,Solved
+C00979,18-09-2024,Karnataka,Mysuru,Robbery,Female,36,Solved
+C01757,27-02-2023,Telangana,Hyderabad,Assault,Male,23,Solved
+C00935,16-02-2024,Kerala,Kozhikode,Cybercrime,Male,31,Pending
+C00634,31-03-2023,Kerala,Kozhikode,Fraud,Female,26,Solved
+C01864,29-12-2023,Delhi,South Delhi,Theft,Male,36,Solved
+C01826,25-09-2021,Karnataka,Bengaluru Urban,Theft,Male,49,Solved
+C01257,13-05-2023,Telangana,Warangal,Theft,Male,12,Solved
+C00553,28-03-2021,Delhi,South Delhi,Assault,Male,32,Solved
+C01204,22-04-2023,Maharashtra,Mumbai City,Assault,Female,36,Pending
+C00030,09-07-2025,Kerala,Ernakulam,Cybercrime,Female,25,Solved
+C00339,21-06-2023,Karnataka,Dakshina Kannada,Theft,Male,34,Pending
+C01782,14-10-2025,Delhi,New Delhi,Assault,Male,26,Pending
+C01081,16-05-2025,Delhi,New Delhi,Robbery,Female,44,Solved
+C00796,06-01-2022,Tamil Nadu,Coimbatore,Burglary,Female,69,Solved
+C00116,13-01-2023,Maharashtra,Nagpur,Assault,Male,28,Pending
+C01543,09-09-2024,Karnataka,Bengaluru Urban,Fraud,Male,19,Solved
+C01599,01-11-2023,Delhi,New Delhi,Assault,Female,34,Solved
+C00033,28-03-2022,Tamil Nadu,Chennai,Theft,Male,24,Solved
+C01611,06-03-2024,Kerala,Thiruvananthapuram,Burglary,Male,54,Solved
+C01519,15-11-2024,Kerala,Ernakulam,Theft,Male,15,Solved
+C01230,13-10-2025,Delhi,New Delhi,Theft,Female,61,Solved
+C01880,12-09-2021,Kerala,Kozhikode,Robbery,Male,22,Pending
+C01952,24-12-2024,Karnataka,Bengaluru Urban,Theft,Male,43,Pending
+C01176,19-12-2024,Delhi,New Delhi,Theft,Female,70,Pending
+C01091,24-09-2021,Delhi,New Delhi,Fraud,Male,32,Solved
+C01523,06-06-2025,Karnataka,Dakshina Kannada,Theft,Male,28,Solved
+C00022,04-03-2022,Tamil Nadu,Chengalpattu,Theft,Male,14,Solved
+C00024,01-11-2021,Maharashtra,Nagpur,Theft,Male,36,Solved
+C01978,15-04-2022,Maharashtra,Nagpur,Assault,Female,32,Solved
+C00995,25-06-2025,Delhi,New Delhi,Assault,Female,42,Solved
+C00763,28-07-2024,Maharashtra,Nagpur,Theft,Male,29,Pending
+C00671,02-06-2025,Karnataka,Dakshina Kannada,Theft,Male,37,Solved
+C01865,22-11-2023,Maharashtra,Pune,Burglary,Male,41,Pending
+C01771,04-11-2023,Tamil Nadu,Chennai,Theft,Male,24,Pending
+C01526,18-03-2023,Karnataka,Mysuru,Fraud,Female,42,Solved
+C00735,22-09-2021,Delhi,New Delhi,Assault,Female,28,Solved
+C00206,09-01-2021,Tamil Nadu,Madurai,Burglary,Male,52,Solved
+C01774,23-02-2024,Telangana,Hyderabad,Cybercrime,Female,22,Pending
+C00932,15-03-2023,Delhi,New Delhi,Assault,Male,66,Solved
+C00628,26-11-2021,Maharashtra,Pune,Theft,Male,25,Solved
+C01775,15-09-2025,Delhi,South Delhi,Assault,Female,43,Solved
+C00412,06-04-2023,Telangana,Hyderabad,Murder,Male,36,Solved
+C00956,29-11-2022,Maharashtra,Mumbai City,Assault,Male,54,Solved
+C00507,18-09-2024,Maharashtra,Mumbai City,Theft,Male,34,Solved
+C00451,17-12-2022,Kerala,Ernakulam,Theft,Male,58,Solved
+C01069,18-07-2022,Karnataka,Bengaluru Urban,Assault,Female,37,Solved
+C01930,14-04-2025,Tamil Nadu,Madurai,Assault,Female,62,Pending
+C00474,09-08-2021,Tamil Nadu,Chennai,Theft,Female,32,Pending
+C00596,22-08-2023,Delhi,South Delhi,Fraud,Male,31,Pending
+C00801,30-10-2021,Delhi,New Delhi,Robbery,Female,21,Solved
+C00692,04-05-2022,Kerala,Ernakulam,Theft,Female,41,Solved
+C00786,22-06-2023,Maharashtra,Pune,Theft,Female,11,Solved
+C00804,15-11-2022,Maharashtra,Pune,Murder,Female,42,Solved
+C00255,19-12-2025,Delhi,South Delhi,Burglary,Male,28,Solved
+C01991,27-02-2023,Delhi,South Delhi,Burglary,Male,22,Solved
+C00713,04-04-2021,Delhi,New Delhi,Robbery,Female,33,Solved
+C00677,26-01-2022,Tamil Nadu,Chennai,Theft,Male,26,Solved
+C00639,31-07-2024,Delhi,South Delhi,Theft,Male,10,Pending
+C00719,25-10-2023,Karnataka,Mysuru,Theft,Female,73,Pending
+C00898,19-05-2021,Kerala,Kozhikode,Theft,Male,53,Solved
+C00913,14-12-2022,Delhi,South Delhi,Theft,Female,49,Pending
+C00985,27-11-2022,Kerala,Thiruvananthapuram,Fraud,Male,15,Pending
+C01979,07-12-2023,Kerala,Kozhikode,Burglary,Male,62,Solved
+C00513,09-01-2025,Tamil Nadu,Chengalpattu,Assault,Male,49,Pending
+C01616,05-06-2023,Karnataka,Dakshina Kannada,Burglary,Male,45,Solved
+C01845,08-03-2022,Maharashtra,Pune,Murder,Female,12,Pending
+C01612,03-04-2021,Telangana,Warangal,Assault,Male,46,Solved
+C00568,03-09-2024,Delhi,New Delhi,Theft,Female,52,Pending
+C00841,17-03-2025,Delhi,New Delhi,Fraud,Male,21,Pending
+C00799,01-05-2021,Telangana,Warangal,Burglary,Female,12,Solved
+C01371,21-09-2021,Telangana,Warangal,Fraud,Female,29,Solved
+C00393,30-07-2022,Kerala,Kozhikode,Theft,Female,33,Pending
+C00918,12-07-2025,Maharashtra,Mumbai City,Cybercrime,Male,52,Solved
+C00373,07-12-2022,Karnataka,Bengaluru Urban,Assault,Male,11,Pending
+C01764,04-08-2023,Telangana,Warangal,Burglary,Male,34,Solved
+C01844,16-05-2025,Telangana,Warangal,Assault,Male,60,Pending
+C00781,14-01-2021,Delhi,New Delhi,Cybercrime,Female,30,Solved
+C01486,14-10-2021,Karnataka,Bengaluru Urban,Theft,Other,13,Pending
+C00949,19-07-2025,Tamil Nadu,Chengalpattu,Assault,Female,17,Solved
+C00736,28-04-2025,Telangana,Warangal,Assault,Male,32,Solved
+C01560,12-01-2025,Telangana,Warangal,Assault,Female,64,Pending
+C00075,17-11-2023,Telangana,Warangal,Fraud,Female,21,Solved
+C01311,30-07-2022,Tamil Nadu,Chengalpattu,Burglary,Female,28,Solved
+C01057,19-12-2022,Maharashtra,Pune,Assault,Male,44,Solved
+C01521,01-11-2023,Delhi,South Delhi,Kidnapping,Female,52,Pending
+C00242,02-06-2024,Kerala,Kozhikode,Burglary,Female,44,Pending
+C01393,08-08-2023,Karnataka,Dakshina Kannada,Assault,Male,36,Solved
+C01769,06-07-2024,Telangana,Warangal,Kidnapping,Female,60,Solved
+C01184,29-11-2023,Telangana,Warangal,Fraud,Female,39,Solved
+C00683,30-08-2024,Telangana,Hyderabad,Fraud,Female,12,Solved
+C00304,20-06-2022,Maharashtra,Mumbai City,Robbery,Male,28,Pending
+C01296,01-02-2024,Telangana,Hyderabad,Cybercrime,Male,19,Solved
+C00941,21-02-2021,Karnataka,Dakshina Kannada,Robbery,Female,42,Solved
+C01013,21-05-2022,Kerala,Thiruvananthapuram,Fraud,Female,32,Solved
+C00939,20-04-2022,Delhi,South Delhi,Theft,Male,17,Solved
+C01475,04-12-2025,Delhi,South Delhi,Assault,Male,45,Pending
+C01082,28-03-2024,Maharashtra,Pune,Burglary,Male,33,Solved
+C01971,05-11-2022,Kerala,Kozhikode,Cybercrime,Male,48,Solved
+C00476,04-03-2021,Kerala,Thiruvananthapuram,Theft,Female,26,Solved
+C00261,05-03-2024,Maharashtra,Nagpur,Burglary,Female,36,Solved
+C01533,28-07-2021,Telangana,Warangal,Assault,Male,44,Pending
+C01000,22-05-2022,Tamil Nadu,Chengalpattu,Burglary,Male,30,Pending
+C01066,20-01-2022,Tamil Nadu,Chengalpattu,Theft,Male,30,Solved
+C01501,02-06-2025,Karnataka,Mysuru,Cybercrime,Male,36,Solved
+C00573,03-02-2021,Delhi,New Delhi,Cybercrime,Male,32,Solved
+C00896,31-08-2025,Kerala,Thiruvananthapuram,Cybercrime,Male,31,Pending
+C00835,02-07-2022,Tamil Nadu,Madurai,Fraud,Male,74,Solved
+C00377,17-12-2024,Kerala,Thiruvananthapuram,Burglary,Male,73,Solved
+C01188,12-07-2023,Telangana,Hyderabad,Assault,Female,48,Solved
+C00771,22-11-2025,Kerala,Ernakulam,Kidnapping,Female,19,Solved
+C01007,04-09-2025,Karnataka,Bengaluru Urban,Robbery,Male,45,Pending
+C00937,27-11-2025,Kerala,Thiruvananthapuram,Assault,Female,64,Solved
+C00384,21-07-2022,Kerala,Ernakulam,Theft,Female,44,Solved
+C01028,16-09-2024,Maharashtra,Pune,Burglary,Female,26,Solved
+C01977,14-02-2025,Delhi,New Delhi,Fraud,Female,34,Solved
+C01527,17-12-2023,Maharashtra,Mumbai City,Cybercrime,Female,37,Solved
+C01846,31-01-2024,Telangana,Hyderabad,Assault,Female,61,Solved
+C00298,28-02-2023,Tamil Nadu,Chennai,Burglary,Male,30,Pending
+C01300,29-12-2023,Delhi,New Delhi,Assault,Female,33,Pending
+C00861,07-10-2024,Tamil Nadu,Coimbatore,Theft,Male,30,Pending
+C01234,11-10-2021,Tamil Nadu,Coimbatore,Burglary,Female,59,Solved
+C00637,27-02-2025,Telangana,Hyderabad,Theft,Female,24,Solved
+C00943,11-06-2023,Tamil Nadu,Coimbatore,Assault,Male,35,Pending
+C00085,22-12-2024,Karnataka,Dakshina Kannada,Assault,Male,50,Pending
+C01360,20-03-2024,Karnataka,Bengaluru Urban,Fraud,Female,32,Solved
+C00552,14-10-2023,Kerala,Thiruvananthapuram,Burglary,Male,35,Solved
+C00817,18-03-2022,Tamil Nadu,Chengalpattu,Burglary,Female,17,Solved
+C00145,17-10-2021,Karnataka,Bengaluru Urban,Theft,Male,41,Solved
+C00356,24-12-2025,Delhi,South Delhi,Fraud,Female,53,Solved
+C01565,09-03-2023,Karnataka,Bengaluru Urban,Burglary,Female,60,Pending
+C01617,24-08-2021,Tamil Nadu,Coimbatore,Theft,Unknown,35,Solved
+C00909,10-08-2022,Telangana,Hyderabad,Assault,Female,44,Solved
+C01373,14-05-2023,Telangana,Warangal,Kidnapping,Female,49,Solved
+C00838,31-08-2024,Delhi,South Delhi,Theft,Female,38,Solved
+C00049,07-09-2021,Maharashtra,Pune,Assault,Male,26,Solved
+C01686,22-03-2023,Delhi,South Delhi,Assault,Female,39,Solved
+C01707,02-09-2022,Karnataka,Bengaluru Urban,Assault,Male,70,Solved
+C00621,23-02-2025,Tamil Nadu,Chennai,Theft,Male,9,Pending
+C01740,21-05-2025,Delhi,New Delhi,Robbery,Female,24,Solved
+C00574,18-11-2022,Kerala,Kozhikode,Theft,Male,55,Solved
+C00182,19-12-2022,Delhi,South Delhi,Burglary,Male,36,Solved
+C01415,11-05-2024,Telangana,Warangal,Robbery,Other,28,Solved
+C01315,21-12-2024,Tamil Nadu,Chengalpattu,Assault,Male,29,Pending
+C00965,12-08-2023,Delhi,New Delhi,Cybercrime,Male,48,Pending
+C01241,13-02-2024,Telangana,Hyderabad,Murder,Female,20,Pending
+C00046,27-02-2021,Delhi,New Delhi,Assault,Female,36,Solved
+C00047,22-07-2022,Telangana,Warangal,Burglary,Female,37,Solved
+C01715,08-04-2022,Tamil Nadu,Coimbatore,Assault,Female,42,Solved
+C00161,24-09-2022,Maharashtra,Nagpur,Theft,Male,31,Solved
+C00739,16-04-2025,Maharashtra,Pune,Fraud,Male,59,Solved
+C00850,19-07-2023,Telangana,Hyderabad,Theft,Male,46,Solved
+C01838,18-11-2025,Karnataka,Dakshina Kannada,Fraud,Male,34,Pending
+C01868,22-09-2024,Kerala,Ernakulam,Assault,Male,48,Pending
+C01244,05-03-2022,Karnataka,Bengaluru Urban,Theft,Male,26,Pending
+C00057,02-11-2021,Maharashtra,Nagpur,Robbery,Female,46,Solved
+C01555,15-12-2025,Karnataka,Bengaluru Urban,Fraud,Female,14,Solved
+C01402,23-11-2021,Tamil Nadu,Coimbatore,Theft,Female,28,Pending
+C01752,18-02-2021,Maharashtra,Pune,Theft,Female,64,Solved
+C00443,18-08-2023,Delhi,South Delhi,Robbery,Male,30,Solved
+C00916,31-08-2024,Kerala,Kozhikode,Theft,Female,60,Solved
+C00868,06-02-2025,Karnataka,Dakshina Kannada,Theft,Male,30,Solved
+C00945,22-06-2022,Maharashtra,Mumbai City,Theft,Male,41,Solved
+C01087,09-05-2022,Telangana,Warangal,Theft,Female,52,Solved
+C01405,14-11-2021,Tamil Nadu,Coimbatore,Fraud,Male,35,Solved
+C00425,20-01-2022,Tamil Nadu,Madurai,Fraud,Male,34,Solved
+C01604,09-02-2023,Maharashtra,Nagpur,Cybercrime,Male,16,Unknown
+C01217,07-03-2023,Karnataka,Dakshina Kannada,Theft,Male,39,Pending
+C00633,18-12-2024,Telangana,Warangal,Cybercrime,Female,47,Pending
+C00802,17-11-2021,Maharashtra,Nagpur,Fraud,Male,62,Pending
+C00321,07-09-2021,Tamil Nadu,Chennai,Assault,Male,40,Pending
+C01663,24-04-2023,Tamil Nadu,Madurai,Cybercrime,Female,25,Solved
+C00955,05-09-2022,Karnataka,Dakshina Kannada,Theft,Female,17,Pending
+C01228,05-11-2021,Delhi,New Delhi,Burglary,Male,19,Solved
+C01213,26-04-2023,Maharashtra,Nagpur,Theft,Male,69,Solved
+C00357,25-04-2023,Kerala,Ernakulam,Theft,Female,19,Solved
+C00699,16-12-2024,Telangana,Hyderabad,Assault,Male,38,Solved
+C00679,14-08-2021,Maharashtra,Mumbai City,Murder,Female,26,Unknown
+C00870,14-02-2025,Telangana,Warangal,Fraud,Female,27,Solved
+C01172,04-01-2021,Maharashtra,Pune,Theft,Male,33,Solved
+C00902,08-10-2023,Karnataka,Mysuru,Burglary,Male,15,Pending
+C00184,26-01-2021,Tamil Nadu,Coimbatore,Theft,Male,41,Solved
+C00258,22-03-2021,Kerala,Kozhikode,Fraud,Female,23,Solved
+C00993,21-12-2022,Kerala,Kozhikode,Assault,Male,42,Solved
+C00648,15-03-2022,Delhi,South Delhi,Assault,Male,41,Solved
+C01633,14-05-2022,Delhi,South Delhi,Burglary,Male,49,Pending
+C01385,03-08-2025,Telangana,Hyderabad,Theft,Female,51,Solved
+C01795,12-02-2024,Delhi,South Delhi,Fraud,Female,44,Solved
+C00066,01-02-2025,Telangana,Hyderabad,Assault,Male,15,Solved
+C01212,19-04-2022,Maharashtra,Pune,Cybercrime,Male,47,Solved
+C00012,17-09-2025,Tamil Nadu,Chennai,Murder,Male,44,Solved
+C00730,19-10-2022,Kerala,Ernakulam,Cybercrime,Female,57,Pending
+C00227,15-12-2022,Delhi,New Delhi,Cybercrime,Male,24,Solved
+C01140,26-09-2024,Maharashtra,Mumbai City,Murder,Male,25,Solved
+C00156,27-07-2024,Delhi,South Delhi,Theft,Female,45,Pending
+C00178,22-04-2021,Tamil Nadu,Chennai,Burglary,Male,37,Solved
+C01187,08-12-2024,Kerala,Thiruvananthapuram,Burglary,Female,30,Solved
+C00445,22-10-2021,Telangana,Warangal,Assault,Male,74,Solved
+C00207,28-04-2024,Maharashtra,Pune,Murder,Male,40,Solved
+C00907,24-11-2021,Tamil Nadu,Madurai,Fraud,Male,48,Solved
+C01710,23-01-2024,Tamil Nadu,Chengalpattu,Theft,Female,26,Solved
+C01840,04-08-2022,Kerala,Ernakulam,Murder,Male,39,Solved
+C00448,23-11-2025,Kerala,Ernakulam,Fraud,Male,50,Pending
+C00693,28-12-2024,Delhi,South Delhi,Theft,Male,20,Pending
+C01387,27-07-2023,Kerala,Ernakulam,Assault,Female,53,Solved
+C00342,14-07-2021,Delhi,South Delhi,Theft,Female,42,Pending
+C01942,08-02-2022,Delhi,South Delhi,Theft,Male,56,Pending
+C01352,28-07-2025,Telangana,Warangal,Fraud,Male,35,Solved
+C00437,25-11-2025,Karnataka,Dakshina Kannada,Fraud,Female,40,Solved
+C00899,09-06-2024,Telangana,Hyderabad,Fraud,Female,28,Solved
+C00689,05-02-2023,Maharashtra,Nagpur,Cybercrime,Female,44,Solved
+C01522,23-10-2024,Delhi,South Delhi,Assault,Male,32,Solved
+C01074,08-04-2023,Delhi,New Delhi,Burglary,Female,27,Unknown
+C01426,04-07-2021,Maharashtra,Pune,Theft,Male,53,Solved
+C00579,23-01-2022,Delhi,New Delhi,Assault,Male,56,Solved
+C00940,19-09-2022,Karnataka,Dakshina Kannada,Fraud,Male,18,Solved
+C02000,06-03-2022,Delhi,New Delhi,Cybercrime,Male,56,Solved
+C00224,28-05-2022,Kerala,Thiruvananthapuram,Burglary,Male,56,Solved
+C01449,22-10-2024,Karnataka,Mysuru,Theft,Female,59,Pending
+C01036,05-01-2025,Maharashtra,Pune,Fraud,Male,47,Pending
+C00694,08-10-2021,Kerala,Kozhikode,Theft,Male,49,Solved
+C00917,25-07-2024,Karnataka,Bengaluru Urban,Burglary,Male,40,Solved
+C01506,11-03-2023,Maharashtra,Pune,Fraud,Female,31,Solved
+C00777,12-01-2022,Karnataka,Mysuru,Assault,Male,69,Solved
+C00498,22-07-2023,Karnataka,Dakshina Kannada,Theft,Female,56,Solved
+C00588,08-07-2024,Karnataka,Bengaluru Urban,Assault,Female,33,Pending
+C01610,04-12-2021,Delhi,South Delhi,Assault,Female,63,Pending
+C01435,28-02-2024,Maharashtra,Nagpur,Robbery,Female,47,Solved
+C00897,29-10-2024,Karnataka,Mysuru,Fraud,Male,35,Solved
+C01151,28-03-2024,Tamil Nadu,Chengalpattu,Cybercrime,Male,54,Solved
+C00494,08-04-2025,Maharashtra,Pune,Robbery,Female,60,Solved
+C00155,10-09-2022,Kerala,Ernakulam,Cybercrime,Male,61,Solved
+C00813,19-11-2024,Delhi,South Delhi,Assault,Female,32,Pending
+C01797,10-04-2022,Kerala,Thiruvananthapuram,Cybercrime,Male,62,Pending
+C00306,15-10-2021,Delhi,South Delhi,Theft,Female,37,Solved
+C01982,24-02-2022,Tamil Nadu,Madurai,Theft,Female,63,Solved
+C00957,05-02-2023,Karnataka,Bengaluru Urban,Assault,Female,27,Pending
+C00402,30-03-2021,Kerala,Ernakulam,Robbery,Male,19,Solved
+C01471,26-05-2024,Delhi,South Delhi,Assault,Female,60,Solved
+C00712,21-08-2024,Karnataka,Mysuru,Theft,Male,34,Solved
+C01086,09-08-2022,Telangana,Warangal,Fraud,Female,61,Solved
+C01934,14-06-2025,Telangana,Hyderabad,Theft,Male,71,Pending
+C01749,01-11-2025,Delhi,South Delhi,Theft,Female,37,Solved
+C01602,06-08-2021,Maharashtra,Mumbai City,Theft,Unknown,48,Pending
+C00475,13-04-2022,Tamil Nadu,Chengalpattu,Assault,Female,65,Solved
+C01092,04-02-2025,Telangana,Hyderabad,Burglary,Male,25,Pending
+C01735,19-02-2024,Delhi,South Delhi,Burglary,Male,51,Solved
+C01595,13-08-2021,Maharashtra,Nagpur,Fraud,Male,16,Solved
+C00089,11-12-2024,Tamil Nadu,Madurai,Theft,Female,36,Solved
+C00267,20-01-2023,Tamil Nadu,Coimbatore,Fraud,Male,42,Pending
+C01206,08-10-2023,Kerala,Kozhikode,Murder,Male,23,Solved
+C00275,12-07-2025,Kerala,Thiruvananthapuram,Assault,Male,27,Solved
+C01107,11-08-2025,Tamil Nadu,Chengalpattu,Theft,Male,38,Pending
+C01905,24-12-2024,Karnataka,Mysuru,Theft,Male,41,Solved
+C00570,27-12-2025,Telangana,Hyderabad,Assault,Female,52,Pending
+C00632,20-07-2021,Tamil Nadu,Coimbatore,Murder,Male,39,Pending
+C01679,25-08-2021,Maharashtra,Mumbai City,Cybercrime,Female,40,Pending
+C01193,14-08-2023,Delhi,New Delhi,Cybercrime,Male,25,Solved
+C01261,17-05-2024,Tamil Nadu,Coimbatore,Theft,Male,61,Solved
+C00740,28-08-2021,Delhi,New Delhi,Theft,Female,59,Pending
+C01455,03-10-2024,Tamil Nadu,Madurai,Murder,Female,41,Pending
+C00092,31-12-2024,Kerala,Ernakulam,Robbery,Male,31,Solved
+C01243,02-07-2024,Kerala,Kozhikode,Theft,Male,69,Solved
+C00318,09-02-2021,Tamil Nadu,Chennai,Robbery,Female,27,Pending
+C00348,10-08-2025,Tamil Nadu,Madurai,Assault,Female,55,Pending
+C01169,02-07-2023,Kerala,Kozhikode,Cybercrime,Female,36,Solved
+C00888,29-09-2022,Tamil Nadu,Chengalpattu,Cybercrime,Female,16,Pending
+C00757,22-08-2023,Delhi,South Delhi,Robbery,Female,29,Pending
+C01395,27-09-2021,Maharashtra,Nagpur,Fraud,Male,26,Pending
+C01860,18-02-2021,Tamil Nadu,Chennai,Cybercrime,Male,30,Pending
+C01791,03-11-2023,Tamil Nadu,Madurai,Cybercrime,Female,45,Solved
+C00043,31-05-2024,Kerala,Ernakulam,Cybercrime,Male,21,Solved
+C01398,16-04-2021,Kerala,Ernakulam,Assault,Male,71,Solved
+C00379,11-10-2025,Delhi,South Delhi,Fraud,Female,12,Pending
+C00395,30-09-2023,Kerala,Ernakulam,Theft,Unknown,53,Solved
+C00866,03-07-2023,Telangana,Warangal,Burglary,Male,63,Solved
+C01077,07-01-2022,Maharashtra,Mumbai City,Theft,Male,57,Solved
+C00194,24-04-2022,Telangana,Warangal,Cybercrime,Male,40,Solved
+C00278,20-09-2023,Delhi,South Delhi,Theft,Female,63,Solved
+C00833,20-11-2024,Delhi,New Delhi,Burglary,Male,47,Solved
+C00742,01-06-2025,Telangana,Hyderabad,Fraud,Female,36,Pending
+C00880,18-03-2024,Telangana,Hyderabad,Assault,Male,56,Pending
+C01703,13-06-2025,Maharashtra,Nagpur,Theft,Male,41,Pending
+C00795,21-03-2021,Tamil Nadu,Chennai,Assault,Female,22,Solved
+C01117,15-11-2021,Telangana,Warangal,Assault,Male,22,Solved
+C00371,25-02-2024,Maharashtra,Pune,Theft,Female,31,Solved
+C01957,21-10-2023,Karnataka,Mysuru,Theft,Female,47,Solved
+C00134,22-05-2022,Kerala,Thiruvananthapuram,Theft,Male,39,Solved
+C00505,22-10-2022,Tamil Nadu,Chengalpattu,Assault,Female,33,Solved
+C01090,18-03-2022,Telangana,Hyderabad,Fraud,Male,40,Pending
+C01955,09-12-2021,Delhi,South Delhi,Theft,Female,18,Solved
+C01106,01-09-2024,Delhi,New Delhi,Burglary,Male,39,Pending
+C00190,29-08-2022,Karnataka,Unknown,Robbery,Female,17,Solved
+C01372,17-06-2024,Tamil Nadu,Chengalpattu,Burglary,Female,28,Pending
+C00088,18-10-2021,Tamil Nadu,Madurai,Murder,Male,54,Solved
+C01829,26-10-2025,Telangana,Warangal,Assault,Female,61,Pending
+C00235,23-08-2024,Delhi,Unknown,Cybercrime,Male,51,Solved
+C00809,14-12-2024,Maharashtra,Mumbai City,Theft,Female,18,Solved
+C00562,06-11-2024,Kerala,Thiruvananthapuram,Fraud,Male,7,Pending
+C00285,28-05-2024,Delhi,New Delhi,Theft,Male,57,Solved
+C01271,02-05-2021,Maharashtra,Pune,Cybercrime,Female,19,Solved
+C00199,26-02-2022,Kerala,Ernakulam,Theft,Male,56,Pending
+C00884,14-05-2022,Maharashtra,Pune,Burglary,Male,13,Pending
+C00123,11-11-2022,Karnataka,Mysuru,Theft,Male,27,Solved
+C01112,04-07-2024,Kerala,Ernakulam,Cybercrime,Female,37,Solved
+C01932,14-02-2024,Delhi,New Delhi,Robbery,Male,66,Solved
+C00970,12-09-2022,Karnataka,Bengaluru Urban,Theft,Male,9,Solved
+C00668,20-11-2021,Tamil Nadu,Madurai,Fraud,Male,21,Solved
+C00895,09-02-2022,Telangana,Warangal,Assault,Male,22,Pending
+C01578,09-01-2022,Kerala,Ernakulam,Assault,Female,75,Solved
+C01480,06-08-2023,Kerala,Kozhikode,Theft,Male,28,Solved
+C00150,29-04-2023,Karnataka,Mysuru,Theft,Female,52,Solved
+C00455,28-05-2023,Telangana,Hyderabad,Cybercrime,Male,23,Pending
+C00715,27-06-2022,Kerala,Kozhikode,Cybercrime,Male,11,Solved
+C01733,22-01-2021,Kerala,Kozhikode,Theft,Female,50,Solved
+C01730,04-12-2021,Tamil Nadu,Chengalpattu,Theft,Male,39,Pending
+C00635,09-12-2025,Telangana,Warangal,Burglary,Male,36,Solved
+C01060,01-11-2021,Delhi,South Delhi,Theft,Male,50,Solved
+C01310,13-06-2023,Karnataka,Bengaluru Urban,Assault,Male,38,Solved
+C01121,08-02-2021,Maharashtra,Nagpur,Theft,Male,64,Solved
+C01412,10-12-2022,Tamil Nadu,Chennai,Theft,Male,55,Solved
+C00273,27-06-2024,Tamil Nadu,Madurai,Cybercrime,Female,10,Solved
+C01726,17-12-2024,Karnataka,Dakshina Kannada,Assault,Male,20,Solved
+C01626,06-01-2022,Telangana,Hyderabad,Robbery,Male,28,Solved
+C01545,03-06-2021,Karnataka,Dakshina Kannada,Cybercrime,Female,28,Pending
+C01420,26-05-2025,Telangana,Hyderabad,Theft,Male,19,Pending
+C01966,18-10-2021,Karnataka,Bengaluru Urban,Theft,Female,45,Solved
+C01520,03-12-2025,Karnataka,Bengaluru Urban,Robbery,Female,43,Solved
+C01470,31-03-2022,Delhi,New Delhi,Assault,Female,12,Pending
+C00382,30-01-2022,Karnataka,Bengaluru Urban,Fraud,Male,28,Pending
+C01990,20-09-2025,Kerala,Kozhikode,Theft,Female,11,Pending
+C01093,20-06-2023,Tamil Nadu,Coimbatore,Fraud,Male,68,Pending
+C01568,22-03-2025,Delhi,New Delhi,Cybercrime,Other,39,Solved
+C00969,11-12-2023,Tamil Nadu,Coimbatore,Theft,Female,71,Pending
+C00352,17-10-2024,Tamil Nadu,Chennai,Burglary,Male,31,Solved
+C00531,01-07-2023,Telangana,Hyderabad,Cybercrime,Male,33,Solved
+C01040,28-03-2022,Telangana,Warangal,Theft,Female,39,Solved
+C00680,11-03-2022,Karnataka,Bengaluru Urban,Theft,Male,63,Solved
+C01636,28-05-2022,Karnataka,Mysuru,Kidnapping,Male,28,Pending
+C00072,22-10-2021,Tamil Nadu,Chengalpattu,Burglary,Male,28,Solved
+C00192,08-12-2025,Kerala,Thiruvananthapuram,Assault,Male,61,Solved
+C00840,24-11-2021,Tamil Nadu,Madurai,Burglary,Female,39,Solved
+C00019,27-01-2023,Delhi,South Delhi,Murder,Female,37,Solved
+C01307,29-09-2022,Karnataka,Mysuru,Kidnapping,Other,11,Pending
+C01268,02-06-2025,Kerala,Kozhikode,Fraud,Male,38,Solved
+C00164,07-07-2021,Karnataka,Mysuru,Burglary,Female,13,Solved
+C00229,12-01-2022,Telangana,Warangal,Burglary,Female,48,Solved
+C00159,24-01-2025,Kerala,Ernakulam,Theft,Female,49,Solved
+C01061,24-11-2022,Maharashtra,Pune,Theft,Female,11,Solved
+C00307,25-03-2021,Maharashtra,Pune,Theft,Female,21,Solved
+C00316,05-02-2025,Tamil Nadu,Chengalpattu,Assault,Unknown,52,Solved
+C00591,23-11-2023,Kerala,Ernakulam,Theft,Female,22,Solved
+C00143,03-06-2021,Kerala,Thiruvananthapuram,Burglary,Male,41,Pending
+C00486,20-04-2022,Delhi,South Delhi,Fraud,Female,14,Pending
+C01032,07-06-2021,Delhi,New Delhi,Fraud,Male,24,Solved
+C00729,19-11-2023,Karnataka,Bengaluru Urban,Theft,Female,58,Solved
+C00502,14-12-2022,Telangana,Warangal,Burglary,Other,16,Pending
+C00459,11-01-2021,Kerala,Ernakulam,Theft,Female,10,Solved
+C00537,25-08-2022,Maharashtra,Mumbai City,Cybercrime,Female,46,Pending
+C01367,06-08-2024,Delhi,New Delhi,Fraud,Female,55,Pending
+C01986,16-06-2023,Kerala,Thiruvananthapuram,Assault,Female,31,Solved
+C01358,12-12-2025,Maharashtra,Mumbai City,Theft,Female,26,Pending
+C01136,06-03-2024,Karnataka,Bengaluru Urban,Fraud,Male,20,Solved
+C01944,07-09-2023,Maharashtra,Nagpur,Theft,Female,21,Solved
+C00720,15-09-2025,Kerala,Kozhikode,Assault,Male,10,Solved
+C01225,23-05-2025,Delhi,South Delhi,Cybercrime,Male,59,Solved
+C00231,11-07-2024,Maharashtra,Nagpur,Fraud,Female,19,Solved
+C01238,01-05-2025,Tamil Nadu,Chengalpattu,Murder,Female,18,Pending
+C01381,29-03-2021,Delhi,South Delhi,Cybercrime,Female,28,Pending
+C01079,08-08-2023,Delhi,South Delhi,Theft,Unknown,54,Pending
+C01220,01-03-2024,Kerala,Thiruvananthapuram,Burglary,Male,13,Solved
+C01269,24-12-2024,Karnataka,Bengaluru Urban,Assault,Male,33,Pending
+C00247,17-10-2023,Delhi,South Delhi,Cybercrime,Male,33,Pending
+C01556,22-05-2023,Telangana,Hyderabad,Theft,Female,22,Solved
+C00249,15-07-2025,Karnataka,Bengaluru Urban,Burglary,Male,60,Solved
+C01073,23-11-2025,Telangana,Hyderabad,Assault,Male,50,Solved
+C01143,20-07-2023,Maharashtra,Pune,Cybercrime,Male,18,Pending
+C01619,20-03-2024,Tamil Nadu,Coimbatore,Fraud,Male,26,Solved
+C01406,11-01-2025,Delhi,New Delhi,Theft,Male,43,Pending
+C01659,07-12-2023,Kerala,Thiruvananthapuram,Burglary,Female,23,Solved
+C01656,17-04-2022,Delhi,South Delhi,Theft,Female,21,Pending
+C01350,06-11-2023,Karnataka,Mysuru,Fraud,Male,46,Solved
+C01661,07-04-2023,Telangana,Unknown,Assault,Male,21,Solved
+C00246,10-01-2024,Kerala,Kozhikode,Cybercrime,Male,55,Solved
+C01339,19-08-2021,Tamil Nadu,Chennai,Fraud,Male,38,Solved
+C01684,15-12-2025,Kerala,Thiruvananthapuram,Theft,Male,41,Solved
+C00368,01-06-2022,Delhi,South Delhi,Kidnapping,Male,45,Solved
+C01383,06-04-2021,Telangana,Hyderabad,Assault,Female,49,Solved
+C01672,02-01-2022,Maharashtra,Pune,Theft,Male,37,Pending
+C01894,09-08-2025,Tamil Nadu,Coimbatore,Robbery,Female,29,Solved
+C01290,17-02-2024,Telangana,Hyderabad,Cybercrime,Male,35,Pending
+C00650,04-10-2021,Telangana,Warangal,Cybercrime,Male,42,Solved
+C00064,19-05-2022,Maharashtra,Pune,Theft,Female,33,Solved
+C01697,09-08-2022,Karnataka,Unknown,Theft,Male,27,Solved
+C01159,09-07-2021,Telangana,Hyderabad,Theft,Male,40,Solved
+C01850,20-11-2022,Tamil Nadu,Coimbatore,Theft,Female,28,Solved
+C00266,06-02-2021,Maharashtra,Pune,Fraud,Male,48,Solved
+C00173,01-06-2022,Tamil Nadu,Chengalpattu,Fraud,Male,31,Solved
+C01025,27-06-2025,Telangana,Hyderabad,Theft,Female,25,Solved
+C00497,12-04-2021,Telangana,Warangal,Fraud,Male,43,Solved
+C00452,23-03-2023,Maharashtra,Nagpur,Cybercrime,Female,40,Solved
+C00303,21-02-2024,Kerala,Thiruvananthapuram,Cybercrime,Male,49,Pending
+C00722,09-06-2025,Maharashtra,Mumbai City,Burglary,Female,35,Solved
+C00987,24-02-2021,Tamil Nadu,Chennai,Cybercrime,Female,56,Solved
+C01933,22-06-2021,Kerala,Kozhikode,Fraud,Female,73,Solved
+C00301,10-07-2022,Tamil Nadu,Madurai,Assault,Male,36,Solved
+C01961,18-12-2022,Karnataka,Dakshina Kannada,Burglary,Female,43,Pending
+C00423,04-04-2024,Delhi,South Delhi,Assault,Male,34,Solved
+C00196,06-12-2024,Kerala,Ernakulam,Theft,Male,43,Solved
+C01002,18-04-2021,Maharashtra,Mumbai City,Theft,Female,32,Solved
+C00754,02-02-2025,Kerala,Thiruvananthapuram,Assault,Male,19,Pending
+C01756,22-07-2024,Kerala,Thiruvananthapuram,Cybercrime,Female,33,Pending
+C00110,18-03-2021,Delhi,South Delhi,Murder,Female,36,Solved
+C01205,04-08-2024,Kerala,Kozhikode,Fraud,Female,56,Pending
+C00336,05-03-2021,Karnataka,Bengaluru Urban,Assault,Male,38,Pending
+C00328,10-05-2025,Maharashtra,Pune,Fraud,Female,59,Pending
+C01876,26-08-2022,Karnataka,Bengaluru Urban,Theft,Female,47,Solved
+C00472,19-12-2023,Kerala,Ernakulam,Assault,Female,34,Pending
+C01581,05-05-2024,Tamil Nadu,Coimbatore,Assault,Female,58,Pending
+C01766,04-09-2023,Maharashtra,Nagpur,Burglary,Female,69,Solved
+C01303,24-03-2025,Telangana,Warangal,Theft,Female,52,Pending
+C00284,01-02-2023,Tamil Nadu,Chengalpattu,Cybercrime,Male,41,Solved
+C01627,14-03-2021,Delhi,South Delhi,Cybercrime,Male,47,Solved
+C01403,20-01-2024,Tamil Nadu,Madurai,Cybercrime,Male,13,Solved
+C01510,15-01-2022,Telangana,Hyderabad,Fraud,Female,27,Solved
+C00615,31-03-2023,Tamil Nadu,Chengalpattu,Burglary,Female,25,Pending
+C01363,30-08-2022,Maharashtra,Pune,Theft,Male,17,Solved
+C01970,26-07-2024,Telangana,Warangal,Theft,Male,56,Unknown
+C01623,04-06-2021,Delhi,South Delhi,Assault,Female,41,Pending
+C01980,04-03-2022,Telangana,Warangal,Assault,Male,46,Solved
+C01430,24-05-2024,Tamil Nadu,Chengalpattu,Cybercrime,Male,23,Solved
+C01052,09-10-2021,Karnataka,Bengaluru Urban,Assault,Female,30,Solved
+C01575,28-10-2024,Telangana,Hyderabad,Fraud,Female,26,Pending
+C00439,19-09-2023,Delhi,New Delhi,Cybercrime,Male,23,Pending
+C00014,29-12-2022,Maharashtra,Mumbai City,Burglary,Male,25,Solved
+C00471,26-05-2024,Karnataka,Mysuru,Fraud,Female,57,Pending
+C00350,04-05-2025,Delhi,South Delhi,Burglary,Other,37,Solved
+C00869,26-06-2021,Karnataka,Unknown,Fraud,Male,25,Pending
+C01858,22-04-2024,Kerala,Ernakulam,Theft,Male,25,Solved
+C01218,04-11-2021,Karnataka,Mysuru,Cybercrime,Male,33,Solved
+C00664,12-11-2023,Telangana,Warangal,Robbery,Unknown,60,Solved
+C01055,06-11-2022,Maharashtra,Mumbai City,Theft,Male,45,Solved
+C01580,28-08-2023,Tamil Nadu,Unknown,Murder,Female,39,Solved
+C01806,01-10-2021,Maharashtra,Mumbai City,Fraud,Female,59,Solved
+C00572,20-09-2024,Karnataka,Dakshina Kannada,Robbery,Male,28,Solved
+C01423,19-05-2024,Tamil Nadu,Coimbatore,Theft,Female,38,Solved
+C00914,02-04-2023,Karnataka,Unknown,Theft,Male,61,Pending
+C00197,17-02-2025,Tamil Nadu,Chennai,Theft,Female,31,Pending
+C00759,03-03-2022,Kerala,Thiruvananthapuram,Burglary,Female,44,Pending
+C01688,30-07-2024,Karnataka,Bengaluru Urban,Theft,Female,48,Solved
+C00234,26-09-2024,Karnataka,Dakshina Kannada,Cybercrime,Female,33,Pending
+C01174,23-08-2024,Karnataka,Dakshina Kannada,Theft,Female,24,Pending
+C00971,14-08-2023,Maharashtra,Mumbai City,Assault,Female,51,Solved
+C00006,15-03-2024,Delhi,New Delhi,Assault,Female,15,Solved
+C01552,14-09-2021,Karnataka,Dakshina Kannada,Murder,Female,18,Unknown
+C01743,30-03-2022,Karnataka,Bengaluru Urban,Theft,Male,28,Solved
+C00093,06-06-2021,Delhi,South Delhi,Robbery,Female,56,Solved
+C00529,19-05-2021,Delhi,South Delhi,Murder,Female,13,Solved
+C00737,15-04-2021,Telangana,Hyderabad,Assault,Female,20,Solved
+C00362,01-03-2021,Tamil Nadu,Chennai,Theft,Female,36,Solved
+C00994,11-11-2022,Tamil Nadu,Madurai,Burglary,Female,39,Pending
+C01830,07-11-2021,Telangana,Hyderabad,Burglary,Female,23,Pending
+C01884,27-07-2024,Telangana,Hyderabad,Fraud,Female,48,Pending
+C00852,16-09-2024,Karnataka,Dakshina Kannada,Assault,Male,33,Pending
+C01410,19-12-2025,Kerala,Kozhikode,Assault,Female,20,Solved
+C00454,09-04-2024,Kerala,Ernakulam,Burglary,Male,30,Solved
+C01638,13-08-2025,Karnataka,Dakshina Kannada,Murder,Female,22,Solved
+C01364,09-03-2021,Kerala,Thiruvananthapuram,Cybercrime,Female,57,Solved
+C01784,19-05-2023,Delhi,New Delhi,Robbery,Female,52,Pending
+C01104,12-08-2021,Kerala,Thiruvananthapuram,Burglary,Male,26,Solved
+C00048,01-12-2025,Delhi,South Delhi,Robbery,Female,24,Solved
+C00485,13-04-2024,Tamil Nadu,Coimbatore,Theft,Female,10,Solved
+C01976,27-11-2023,Tamil Nadu,Madurai,Theft,Male,68,Pending
+C00704,12-08-2023,Kerala,Thiruvananthapuram,Cybercrime,Male,33,Pending
+C00203,20-06-2024,Karnataka,Dakshina Kannada,Theft,Male,34,Pending
+C01699,10-06-2024,Tamil Nadu,Chennai,Theft,Male,23,Solved
+C00163,10-09-2025,Maharashtra,Mumbai City,Cybercrime,Male,16,Solved
+C01348,18-11-2021,Delhi,New Delhi,Theft,Male,47,Solved
+C00541,21-03-2021,Tamil Nadu,Madurai,Theft,Female,76,Pending
+C01382,25-08-2023,Tamil Nadu,Chennai,Theft,Male,20,Pending
+C00845,26-03-2025,Karnataka,Bengaluru Urban,Assault,Male,49,Solved
+C00768,17-06-2023,Telangana,Hyderabad,Assault,Female,27,Solved
+C01071,09-04-2024,Telangana,Warangal,Theft,Male,65,Solved
+C00181,21-05-2025,Telangana,Warangal,Assault,Male,9,Solved
+C00718,02-07-2024,Tamil Nadu,Chennai,Fraud,Male,52,Unknown
+C00536,05-11-2024,Maharashtra,Pune,Theft,Male,46,Solved
+C00695,10-12-2021,Maharashtra,Mumbai City,Burglary,Male,32,Pending
+C01862,01-01-2022,Tamil Nadu,Coimbatore,Burglary,Unknown,14,Solved
+C00933,18-10-2024,Maharashtra,Pune,Burglary,Female,49,Solved
+C01870,19-09-2022,Tamil Nadu,Madurai,Theft,Female,25,Pending
+C01210,22-03-2023,Telangana,Warangal,Burglary,Other,46,Solved
+C01369,05-11-2025,Kerala,Thiruvananthapuram,Cybercrime,Male,23,Solved
+C01491,27-03-2025,Karnataka,Mysuru,Fraud,Female,62,Pending
+C00193,24-09-2024,Telangana,Warangal,Assault,Female,8,Solved
+C01695,09-01-2024,Tamil Nadu,Chennai,Burglary,Male,28,Solved
+C01237,03-04-2022,Kerala,Kozhikode,Cybercrime,Male,14,Solved
+C01767,10-03-2024,Telangana,Warangal,Assault,Male,26,Solved
+C01313,16-11-2021,Tamil Nadu,Chengalpattu,Robbery,Female,43,Solved
+C00669,24-02-2023,Tamil Nadu,Madurai,Fraud,Female,25,Solved
+C01892,14-06-2025,Maharashtra,Pune,Robbery,Male,34,Pending
+C01655,12-04-2025,Tamil Nadu,Madurai,Fraud,Male,40,Solved
+C01671,07-08-2022,Kerala,Thiruvananthapuram,Robbery,Female,62,Solved
+C00925,15-07-2024,Karnataka,Dakshina Kannada,Burglary,Female,22,Solved
+C00905,19-07-2023,Telangana,Hyderabad,Cybercrime,Male,60,Solved
+C01318,20-05-2024,Maharashtra,Mumbai City,Burglary,Male,12,Pending
+C00630,26-12-2025,Kerala,Kozhikode,Burglary,Male,29,Solved
+C00611,12-07-2025,Delhi,New Delhi,Theft,Female,19,Solved
+C01254,07-09-2022,Telangana,Warangal,Burglary,Male,28,Solved
+C01802,03-09-2021,Tamil Nadu,Chennai,Theft,Male,20,Solved
+C00760,10-03-2024,Telangana,Hyderabad,Assault,Female,11,Solved
+C01457,16-09-2024,Tamil Nadu,Coimbatore,Fraud,Female,25,Solved
+C00330,26-06-2024,Tamil Nadu,Chennai,Theft,Female,33,Pending
+C00280,31-07-2023,Maharashtra,Nagpur,Theft,Female,50,Solved
+C00419,01-01-2024,Maharashtra,Nagpur,Cybercrime,Female,68,Solved
+C01781,26-02-2021,Delhi,New Delhi,Cybercrime,Female,33,Pending
+C01516,12-10-2022,Karnataka,Dakshina Kannada,Cybercrime,Female,34,Solved
+C01407,02-12-2021,Tamil Nadu,Madurai,Cybercrime,Male,33,Pending
+C00836,28-08-2025,Delhi,South Delhi,Theft,Female,27,Solved
+C01724,16-04-2025,Kerala,Ernakulam,Theft,Male,13,Solved
+C00484,29-04-2023,Tamil Nadu,Madurai,Fraud,Female,32,Solved
+C00499,24-01-2024,Delhi,South Delhi,Theft,Female,48,Solved
+C01281,05-05-2021,Telangana,Warangal,Theft,Female,46,Solved
+C01960,18-06-2024,Karnataka,Dakshina Kannada,Cybercrime,Female,29,Pending
+C01946,06-11-2024,Telangana,Hyderabad,Assault,Male,23,Solved
+C01019,06-12-2024,Delhi,New Delhi,Burglary,Male,8,Pending
+C00842,11-05-2022,Tamil Nadu,Madurai,Theft,Male,35,Solved
+C01144,17-01-2022,Karnataka,Dakshina Kannada,Cybercrime,Female,56,Pending
+C01896,22-02-2022,Karnataka,Bengaluru Urban,Assault,Male,51,Solved
+C01570,13-04-2023,Karnataka,Bengaluru Urban,Burglary,Female,19,Solved
+C00710,18-03-2023,Kerala,Thiruvananthapuram,Theft,Female,28,Solved
+C01417,20-01-2025,Maharashtra,Nagpur,Theft,Female,60,Solved
+C00561,22-10-2024,Delhi,New Delhi,Theft,Male,21,Solved
+C01614,06-10-2024,Maharashtra,Nagpur,Assault,Male,14,Pending
+C01122,12-10-2022,Karnataka,Bengaluru Urban,Theft,Female,46,Solved
+C00034,18-09-2025,Delhi,New Delhi,Assault,Female,52,Solved
+C01434,02-06-2021,Kerala,Kozhikode,Theft,Male,60,Solved
+C01328,06-04-2022,Delhi,New Delhi,Theft,Female,45,Solved
+C01809,09-10-2021,Kerala,Ernakulam,Cybercrime,Female,68,Solved
+C00095,24-01-2022,Karnataka,Mysuru,Cybercrime,Male,12,Pending
+C00769,20-03-2022,Maharashtra,Nagpur,Burglary,Male,50,Pending
+C00172,24-10-2025,Telangana,Warangal,Murder,Male,37,Pending
+C00717,08-09-2023,Telangana,Warangal,Assault,Female,27,Solved
+C01512,09-02-2023,Telangana,Hyderabad,Theft,Unknown,38,Solved
+C00903,07-06-2024,Tamil Nadu,Chennai,Burglary,Female,37,Solved
+C00750,03-06-2022,Karnataka,Dakshina Kannada,Fraud,Male,55,Solved
+C00527,01-03-2022,Tamil Nadu,Madurai,Robbery,Female,47,Solved
+C01650,09-10-2023,Delhi,New Delhi,Assault,Female,73,Solved
+C01101,19-08-2025,Karnataka,Bengaluru Urban,Theft,Female,77,Pending
+C00337,25-01-2021,Maharashtra,Pune,Theft,Female,29,Solved
+C01448,19-05-2025,Karnataka,Mysuru,Assault,Unknown,10,Solved
+C00025,13-08-2023,Maharashtra,Pune,Burglary,Male,18,Solved
+C00060,07-02-2024,Karnataka,Mysuru,Robbery,Male,36,Solved
+C00600,21-09-2022,Tamil Nadu,Coimbatore,Fraud,Female,42,Pending
+C00244,06-10-2024,Maharashtra,Mumbai City,Burglary,Male,25,Solved
+C00259,14-05-2023,Tamil Nadu,Chennai,Robbery,Female,31,Pending
+C01445,08-05-2023,Tamil Nadu,Coimbatore,Cybercrime,Female,19,Solved
+C00056,08-07-2022,Kerala,Ernakulam,Cybercrime,Female,45,Pending
+C01045,30-06-2025,Maharashtra,Nagpur,Burglary,Female,28,Solved
+C00708,09-06-2021,Telangana,Warangal,Burglary,Female,40,Solved
+C01128,05-01-2022,Delhi,South Delhi,Robbery,Female,20,Solved
+C00610,27-07-2023,Tamil Nadu,Coimbatore,Assault,Male,70,Unknown
+C00524,13-01-2021,Delhi,New Delhi,Kidnapping,Male,27,Solved
+C00758,05-08-2021,Delhi,New Delhi,Burglary,Male,58,Solved
+C00441,23-11-2025,Kerala,Kozhikode,Burglary,Male,37,Solved
+C00973,30-10-2023,Telangana,Hyderabad,Theft,Male,69,Solved
+C01787,27-04-2023,Delhi,New Delhi,Burglary,Male,20,Solved
+C00061,13-08-2021,Kerala,Ernakulam,Theft,Male,64,Solved
+C00309,09-04-2025,Maharashtra,Pune,Theft,Male,44,Solved
+C00329,08-11-2025,Tamil Nadu,Madurai,Robbery,Female,42,Pending
+C00058,26-06-2025,Tamil Nadu,Coimbatore,Assault,Male,64,Solved
+C00666,03-12-2022,Maharashtra,Pune,Cybercrime,Male,54,Solved
+C00762,21-05-2024,Telangana,Hyderabad,Theft,Female,74,Solved
+C01219,02-11-2021,Tamil Nadu,Coimbatore,Murder,Female,25,Solved
+C00170,16-10-2022,Kerala,Thiruvananthapuram,Theft,Male,22,Pending
+C01871,22-08-2021,Tamil Nadu,Coimbatore,Cybercrime,Female,36,Solved
+C00067,04-07-2024,Tamil Nadu,Madurai,Assault,Male,44,Solved
+C00582,01-07-2024,Delhi,South Delhi,Assault,Female,31,Solved
+C01240,16-11-2024,Karnataka,Bengaluru Urban,Theft,Male,14,Solved
+C01279,30-06-2022,Telangana,Warangal,Assault,Male,34,Solved
+C00882,12-08-2024,Delhi,New Delhi,Burglary,Male,24,Solved
+C00716,11-02-2022,Tamil Nadu,Coimbatore,Assault,Male,30,Solved
+C01823,21-07-2024,Telangana,Hyderabad,Burglary,Male,60,Pending
+C01026,01-02-2023,Maharashtra,Nagpur,Fraud,Female,34,Solved
+C00705,17-01-2024,Kerala,Thiruvananthapuram,Assault,Male,49,Solved
+C01579,08-04-2021,Tamil Nadu,Chengalpattu,Assault,Female,38,Pending
+C00411,06-05-2022,Karnataka,Bengaluru Urban,Theft,Female,42,Pending
+C01915,23-01-2023,Karnataka,Dakshina Kannada,Fraud,Female,56,Solved
+C00480,17-10-2022,Kerala,Kozhikode,Burglary,Female,24,Solved
+C00706,07-01-2023,Telangana,Warangal,Fraud,Female,20,Solved
+C01454,16-12-2025,Tamil Nadu,Chengalpattu,Theft,Female,23,Solved
+C00631,20-09-2023,Maharashtra,Nagpur,Robbery,Male,24,Solved
+C00953,25-07-2021,Tamil Nadu,Chengalpattu,Theft,Female,40,Pending
+C01274,09-03-2024,Tamil Nadu,Chengalpattu,Burglary,Male,39,Solved
+C01049,16-04-2025,Karnataka,Dakshina Kannada,Fraud,Female,30,Solved
+C01458,17-08-2022,Telangana,Warangal,Assault,Male,19,Solved
+C00063,28-05-2022,Tamil Nadu,Chennai,Theft,Female,38,Solved
+C00598,20-08-2025,Delhi,South Delhi,Assault,Female,27,Solved
+C00435,12-05-2022,Telangana,Warangal,Assault,Female,11,Pending
+C01433,24-03-2025,Karnataka,Dakshina Kannada,Robbery,Female,66,Solved
+C01727,16-03-2023,Delhi,South Delhi,Theft,Male,46,Pending
+C01899,19-09-2024,Maharashtra,Mumbai City,Theft,Male,33,Solved
+C00292,02-05-2021,Karnataka,Dakshina Kannada,Robbery,Female,14,Pending
+C00997,29-01-2021,Telangana,Hyderabad,Assault,Female,36,Pending
+C00062,05-04-2025,Delhi,New Delhi,Assault,Male,23,Solved
+C01951,07-07-2021,Karnataka,Mysuru,Cybercrime,Male,20,Solved
+C01680,17-09-2022,Delhi,South Delhi,Cybercrime,Female,19,Pending
+C01640,10-01-2024,Karnataka,Mysuru,Theft,Female,33,Solved
+C01043,02-02-2024,Telangana,Hyderabad,Burglary,Male,50,Solved
+C01163,10-06-2023,Karnataka,Mysuru,Kidnapping,Female,52,Solved
+C00783,06-11-2024,Tamil Nadu,Coimbatore,Burglary,Female,32,Solved
+C00605,03-06-2025,Telangana,Hyderabad,Theft,Female,49,Solved
+C01224,27-01-2024,Telangana,Hyderabad,Murder,Male,36,Pending
+C00654,20-01-2024,Kerala,Thiruvananthapuram,Robbery,Male,50,Pending
+C00351,31-05-2023,Telangana,Warangal,Assault,Male,45,Solved
+C01068,16-09-2021,Delhi,New Delhi,Burglary,Male,65,Solved
+C01647,06-03-2024,Kerala,Kozhikode,Burglary,Female,34,Solved
+C01173,19-07-2024,Delhi,New Delhi,Theft,Female,33,Pending
+C01639,09-12-2023,Maharashtra,Nagpur,Murder,Female,37,Solved
+C01462,09-05-2021,Maharashtra,Nagpur,Fraud,Female,47,Pending
+C01461,01-10-2024,Telangana,Hyderabad,Theft,Male,27,Solved
+C01153,20-12-2023,Telangana,Warangal,Theft,Female,16,Pending
+C00115,28-09-2024,Kerala,Thiruvananthapuram,Robbery,Male,12,Solved
+C00968,15-12-2021,Kerala,Ernakulam,Theft,Female,24,Solved
+C01694,20-06-2022,Karnataka,Bengaluru Urban,Robbery,Female,39,Solved
+C01651,07-12-2023,Delhi,New Delhi,Fraud,Female,58,Pending
+C01908,03-11-2025,Maharashtra,Nagpur,Fraud,Male,14,Solved
+C01665,30-05-2024,Delhi,South Delhi,Assault,Male,50,Solved
+C00623,19-09-2022,Karnataka,Bengaluru Urban,Theft,Male,30,Pending
+C00975,21-09-2023,Telangana,Hyderabad,Cybercrime,Male,38,Solved
+C00276,30-07-2025,Delhi,New Delhi,Assault,Male,59,Pending
+C00015,23-05-2022,Telangana,Warangal,Assault,Female,17,Solved
+C00545,08-03-2021,Karnataka,Dakshina Kannada,Burglary,Female,30,Pending
+C01439,17-11-2022,Maharashtra,Pune,Burglary,Female,38,Solved
+C00082,09-09-2023,Tamil Nadu,Madurai,Cybercrime,Female,43,Solved
+C01133,16-01-2023,Tamil Nadu,Chengalpattu,Robbery,Female,34,Solved
+C01027,09-08-2021,Maharashtra,Mumbai City,Theft,Male,40,Solved
+C00482,02-09-2022,Kerala,Kozhikode,Theft,Male,70,Solved
+C01765,27-08-2022,Maharashtra,Nagpur,Theft,Female,46,Solved
+C00798,16-12-2024,Telangana,Hyderabad,Theft,Female,52,Solved
+C00327,22-05-2021,Kerala,Thiruvananthapuram,Assault,Male,11,Solved
+C01814,23-04-2024,Maharashtra,Nagpur,Theft,Female,17,Solved
+C00481,10-10-2025,Kerala,Kozhikode,Assault,Female,57,Solved
+C01691,27-04-2021,Tamil Nadu,Chengalpattu,Fraud,Female,30,Pending
+C00453,24-09-2022,Telangana,Warangal,Fraud,Female,64,Solved
+C01620,03-03-2025,Karnataka,Bengaluru Urban,Assault,Male,54,Solved
+C01286,18-01-2021,Kerala,Kozhikode,Fraud,Female,16,Solved
+C01746,07-11-2022,Telangana,Warangal,Theft,Male,48,Pending
+C00138,27-07-2022,Karnataka,Dakshina Kannada,Theft,Male,27,Solved
+C01685,03-01-2022,Delhi,New Delhi,Fraud,Male,51,Solved
+C00606,10-03-2021,Karnataka,Dakshina Kannada,Murder,Female,31,Solved
+C00749,01-08-2025,Kerala,Kozhikode,Cybercrime,Other,48,Pending
+C00810,26-05-2024,Tamil Nadu,Chengalpattu,Assault,Female,26,Pending
+C01509,14-04-2025,Kerala,Thiruvananthapuram,Theft,Female,36,Pending
+C00185,01-05-2023,Telangana,Hyderabad,Burglary,Male,42,Pending
+C01563,08-08-2021,Telangana,Hyderabad,Fraud,Female,36,Solved
+C01725,21-04-2024,Tamil Nadu,Chennai,Burglary,Male,15,Solved
+C01557,18-09-2025,Maharashtra,Nagpur,Theft,Male,19,Pending
+C01601,21-06-2023,Karnataka,Bengaluru Urban,Assault,Female,50,Solved
+C00944,17-03-2023,Maharashtra,Nagpur,Fraud,Male,19,Solved
+C01597,04-12-2022,Tamil Nadu,Coimbatore,Theft,Female,36,Solved
+C00400,28-07-2025,Telangana,Hyderabad,Burglary,Female,22,Solved
+C00674,17-11-2025,Karnataka,Bengaluru Urban,Theft,Female,55,Solved
+C00991,12-05-2024,Telangana,Warangal,Cybercrime,Female,49,Solved
+C00900,17-09-2023,Telangana,Hyderabad,Theft,Male,45,Solved
+C01711,01-07-2024,Karnataka,Bengaluru Urban,Assault,Female,36,Solved
+C01374,20-01-2025,Telangana,Hyderabad,Assault,Male,47,Solved
+C01949,15-10-2023,Kerala,Thiruvananthapuram,Burglary,Female,42,Pending
+C00684,22-09-2024,Maharashtra,Nagpur,Theft,Male,32,Pending
+C00877,09-11-2023,Karnataka,Bengaluru Urban,Theft,Male,37,Pending
+C01494,15-06-2025,Telangana,Warangal,Burglary,Male,54,Pending
+C01625,08-09-2025,Kerala,Kozhikode,Assault,Female,33,Solved
+C00587,18-04-2024,Kerala,Kozhikode,Burglary,Other,23,Solved
+C01312,27-03-2021,Karnataka,Bengaluru Urban,Theft,Female,39,Solved
+C01481,03-08-2022,Delhi,South Delhi,Assault,Female,31,Pending
+C01337,10-11-2021,Karnataka,Bengaluru Urban,Burglary,Male,27,Solved
+C00018,25-01-2021,Kerala,Thiruvananthapuram,Cybercrime,Male,27,Solved
+C01231,15-11-2023,Delhi,South Delhi,Theft,Male,24,Pending
+C01628,12-07-2021,Telangana,Hyderabad,Assault,Female,34,Solved
+C01842,19-10-2025,Kerala,Kozhikode,Robbery,Female,23,Solved
+C00848,20-08-2024,Telangana,Hyderabad,Cybercrime,Female,28,Solved
+C01276,18-10-2025,Maharashtra,Mumbai City,Assault,Female,43,Solved
+C00346,27-02-2023,Delhi,South Delhi,Theft,Female,73,Solved
+C00645,23-12-2022,Delhi,New Delhi,Theft,Male,58,Pending
+C00685,25-02-2025,Karnataka,Bengaluru Urban,Cybercrime,Male,60,Solved
+C00593,26-09-2022,Karnataka,Mysuru,Theft,Male,34,Solved
+C00859,16-06-2023,Kerala,Unknown,Theft,Male,38,Solved
+C00390,02-01-2021,Karnataka,Bengaluru Urban,Cybercrime,Female,28,Solved
+C00118,27-06-2022,Kerala,Thiruvananthapuram,Theft,Female,41,Pending
+C01962,05-03-2023,Telangana,Hyderabad,Theft,Female,47,Solved
+C01770,30-10-2022,Tamil Nadu,Chennai,Theft,Female,23,Pending
+C00299,25-08-2021,Maharashtra,Nagpur,Assault,Male,48,Solved
+C00103,19-11-2025,Telangana,Warangal,Assault,Female,24,Solved
+C00808,02-11-2021,Tamil Nadu,Chengalpattu,Cybercrime,Female,61,Solved
+C00990,09-04-2023,Tamil Nadu,Chennai,Burglary,Male,36,Solved
+C00528,15-02-2022,Karnataka,Mysuru,Robbery,Female,14,Solved
+C00461,28-06-2025,Telangana,Warangal,Theft,Female,52,Solved
+C00017,30-10-2024,Karnataka,Mysuru,Murder,Male,23,Solved
+C00053,13-05-2023,Karnataka,Bengaluru Urban,Assault,Male,31,Solved
+C00928,22-06-2021,Kerala,Thiruvananthapuram,Theft,Male,36,Solved
+C00912,23-03-2023,Karnataka,Bengaluru Urban,Theft,Male,66,Solved
+C00281,04-12-2023,Delhi,South Delhi,Robbery,Female,35,Solved
+C01229,21-01-2025,Telangana,Hyderabad,Burglary,Female,57,Pending
+C01446,13-03-2025,Delhi,South Delhi,Burglary,Male,46,Solved
+C01137,31-03-2023,Delhi,South Delhi,Theft,Female,43,Solved
+C00778,24-08-2023,Karnataka,Dakshina Kannada,Theft,Female,21,Solved
+C01773,25-01-2023,Kerala,Thiruvananthapuram,Assault,Female,28,Solved
+C00176,10-02-2025,Karnataka,Bengaluru Urban,Fraud,Male,28,Solved
+C01342,21-02-2024,Delhi,New Delhi,Cybercrime,Male,42,Solved
+C01689,03-01-2021,Telangana,Hyderabad,Theft,Female,57,Solved
+C00099,17-06-2022,Telangana,Warangal,Fraud,Male,39,Solved
+C01198,09-02-2021,Kerala,Kozhikode,Cybercrime,Female,36,Solved
+C00456,17-02-2021,Delhi,Unknown,Burglary,Male,11,Solved
+C00820,16-06-2022,Karnataka,Bengaluru Urban,Theft,Female,41,Pending
+C00641,11-11-2023,Tamil Nadu,Chengalpattu,Robbery,Male,56,Solved
+C00378,30-05-2024,Maharashtra,Nagpur,Theft,Female,20,Solved
+C01442,15-06-2025,Karnataka,Bengaluru Urban,Burglary,Female,19,Pending
+C01901,26-12-2025,Kerala,Kozhikode,Fraud,Female,38,Solved
+C01525,17-09-2023,Kerala,Ernakulam,Burglary,Female,67,Pending
+C00389,13-03-2024,Kerala,Unknown,Fraud,Male,33,Pending
+C01583,07-01-2024,Delhi,South Delhi,Theft,Female,44,Solved
+C00355,03-06-2021,Karnataka,Mysuru,Burglary,Male,60,Pending
+C00617,24-03-2024,Maharashtra,Mumbai City,Assault,Female,58,Solved
+C00496,18-08-2025,Kerala,Ernakulam,Fraud,Male,42,Solved
+C00055,20-08-2021,Tamil Nadu,Coimbatore,Kidnapping,Male,27,Solved
+C00658,03-07-2021,Telangana,Hyderabad,Theft,Female,59,Pending
+C00148,21-09-2024,Maharashtra,Nagpur,Theft,Female,43,Solved
+C00198,31-12-2025,Delhi,New Delhi,Cybercrime,Female,47,Solved
+C00396,02-12-2021,Delhi,New Delhi,Burglary,Male,15,Solved
+C01452,20-02-2021,Maharashtra,Mumbai City,Kidnapping,Male,26,Solved
+C00376,03-03-2022,Delhi,South Delhi,Murder,Male,25,Solved
+C01705,15-10-2022,Telangana,Warangal,Fraud,Female,31,Pending
+C01401,11-10-2025,Kerala,Ernakulam,Theft,Other,17,Solved
+C00238,12-09-2024,Tamil Nadu,Madurai,Theft,Male,36,Solved
+C00468,08-12-2023,Karnataka,Dakshina Kannada,Murder,Male,9,Solved
+C01248,14-07-2023,Delhi,New Delhi,Assault,Male,40,Pending
+C00558,10-08-2025,Tamil Nadu,Coimbatore,Theft,Male,18,Solved
+C00004,14-04-2024,Delhi,South Delhi,Theft,Male,39,Solved
+C01105,01-06-2025,Karnataka,Mysuru,Fraud,Female,15,Pending
+C00071,27-10-2023,Karnataka,Dakshina Kannada,Theft,Male,8,Solved
+C00323,08-03-2023,Telangana,Warangal,Burglary,Female,13,Pending
+C00858,04-07-2022,Telangana,Warangal,Theft,Female,32,Pending
+C00243,14-09-2025,Telangana,Warangal,Theft,Female,38,Pending
+C00291,30-01-2023,Kerala,Ernakulam,Kidnapping,Male,13,Solved
+C00923,15-04-2024,Maharashtra,Nagpur,Theft,Female,36,Solved
+C01284,20-10-2025,Delhi,New Delhi,Theft,Female,43,Solved
+C01959,06-04-2021,Maharashtra,Mumbai City,Assault,Female,52,Solved
+C00406,22-10-2022,Delhi,New Delhi,Assault,Male,28,Solved
+C00290,05-08-2024,Kerala,Ernakulam,Murder,Female,32,Solved
+C01042,21-04-2024,Tamil Nadu,Chengalpattu,Fraud,Female,36,Solved
+C01803,24-01-2021,Kerala,Thiruvananthapuram,Assault,Female,43,Pending
+C00613,16-09-2025,Karnataka,Dakshina Kannada,Burglary,Male,51,Unknown
+C00977,12-05-2024,Karnataka,Mysuru,Robbery,Female,39,Solved
+C00094,06-09-2025,Tamil Nadu,Madurai,Fraud,Male,69,Solved
+C00211,24-10-2023,Delhi,New Delhi,Assault,Female,25,Solved
+C01889,09-05-2024,Maharashtra,Mumbai City,Kidnapping,Female,31,Pending
+C00320,02-01-2022,Telangana,Hyderabad,Theft,Male,40,Pending
+C01440,24-09-2024,Maharashtra,Mumbai City,Theft,Female,63,Pending
+C01334,25-08-2025,Karnataka,Mysuru,Assault,Male,25,Solved
+C01207,19-12-2022,Maharashtra,Nagpur,Robbery,Female,17,Solved
+C01642,14-11-2021,Kerala,Kozhikode,Assault,Male,58,Solved
+C01577,21-05-2025,Telangana,Warangal,Theft,Male,27,Pending
+C00386,20-07-2021,Telangana,Hyderabad,Assault,Male,41,Solved
+C00747,20-01-2023,Karnataka,Mysuru,Assault,Male,31,Solved
+C00016,24-07-2022,Delhi,New Delhi,Cybercrime,Female,27,Solved
+C01113,26-11-2025,Delhi,New Delhi,Burglary,Male,31,Solved
+C01396,21-07-2022,Karnataka,Bengaluru Urban,Cybercrime,Male,47,Pending
+C00522,27-12-2024,Kerala,Thiruvananthapuram,Burglary,Male,45,Solved
+C01355,05-07-2022,Telangana,Warangal,Burglary,Male,64,Solved
+C01267,04-06-2021,Tamil Nadu,Chengalpattu,Robbery,Male,17,Pending
+C01059,01-11-2021,Maharashtra,Nagpur,Burglary,Male,52,Solved
+C01937,28-11-2025,Karnataka,Bengaluru Urban,Assault,Male,45,Solved
+C00003,02-05-2021,Maharashtra,Nagpur,Theft,Male,42,Pending
+C01263,05-07-2022,Tamil Nadu,Chengalpattu,Murder,Male,36,Solved
+C01251,09-07-2021,Telangana,Warangal,Theft,Male,12,Pending
+C00520,26-04-2025,Maharashtra,Pune,Theft,Male,17,Pending
+C00083,11-11-2022,Kerala,Thiruvananthapuram,Fraud,Female,42,Solved
+C00488,04-04-2022,Kerala,Kozhikode,Burglary,Female,38,Pending
+C01723,09-06-2022,Kerala,Thiruvananthapuram,Burglary,Male,75,Pending
+C01419,19-12-2024,Kerala,Thiruvananthapuram,Robbery,Female,66,Solved
+C00696,02-04-2022,Telangana,Hyderabad,Murder,Male,65,Solved
+C00325,06-07-2025,Delhi,South Delhi,Cybercrime,Female,15,Solved
+C01891,30-11-2021,Delhi,New Delhi,Robbery,Male,54,Solved
+C00595,12-07-2023,Delhi,South Delhi,Fraud,Unknown,29,Solved
+C01943,03-11-2023,Kerala,Ernakulam,Theft,Male,20,Solved
+C01469,03-07-2022,Karnataka,Mysuru,Cybercrime,Female,49,Solved
+C01011,10-07-2025,Maharashtra,Nagpur,Theft,Male,30,Pending
+C00556,05-03-2021,Karnataka,Mysuru,Assault,Male,28,Pending
+C00189,18-04-2021,Telangana,Warangal,Fraud,Female,45,Pending
+C00399,30-11-2024,Karnataka,Mysuru,Theft,Female,40,Solved
+C01529,13-10-2023,Karnataka,Mysuru,Assault,Female,69,Pending
+C00765,14-02-2023,Delhi,New Delhi,Theft,Female,38,Pending
+C01630,11-09-2021,Karnataka,Dakshina Kannada,Assault,Male,19,Pending
+C00272,13-05-2025,Maharashtra,Pune,Murder,Female,39,Solved
+C00964,30-03-2023,Delhi,South Delhi,Theft,Female,68,Pending
+C01548,02-07-2025,Kerala,Ernakulam,Assault,Male,55,Solved
+C01507,02-12-2022,Karnataka,Bengaluru Urban,Assault,Female,15,Pending
+C01477,16-10-2021,Delhi,South Delhi,Burglary,Male,44,Solved
+C01425,17-08-2023,Delhi,South Delhi,Fraud,Male,39,Solved
+C01995,17-03-2021,Tamil Nadu,Chennai,Theft,Male,30,Pending
+C01031,27-12-2025,Tamil Nadu,Coimbatore,Theft,Female,34,Solved
+C00487,05-12-2025,Tamil Nadu,Chennai,Theft,Male,20,Solved
+C00233,17-07-2025,Tamil Nadu,Coimbatore,Assault,Female,25,Pending
+C01256,24-10-2025,Karnataka,Bengaluru Urban,Assault,Female,36,Solved
+C01053,28-05-2022,Maharashtra,Mumbai City,Burglary,Male,28,Solved
+C00462,17-11-2022,Delhi,South Delhi,Kidnapping,Male,65,Pending
+C01451,09-04-2024,Delhi,New Delhi,Theft,Male,47,Pending
+C00391,28-05-2024,Delhi,New Delhi,Kidnapping,Female,13,Solved
+C01755,01-05-2023,Telangana,Hyderabad,Theft,Female,62,Solved
+C00551,24-11-2025,Telangana,Warangal,Assault,Male,19,Solved
+C01321,15-03-2022,Tamil Nadu,Chengalpattu,Theft,Male,52,Solved
+C00962,10-05-2023,Telangana,Hyderabad,Robbery,Female,32,Pending
+C01810,06-12-2024,Kerala,Thiruvananthapuram,Theft,Female,77,Solved
+C00101,13-11-2022,Maharashtra,Pune,Assault,Female,26,Solved
+C01333,18-01-2022,Maharashtra,Mumbai City,Assault,Male,47,Solved
+C01786,26-09-2025,Tamil Nadu,Chennai,Assault,Female,30,Solved
+C01562,31-01-2024,Kerala,Thiruvananthapuram,Burglary,Male,13,Solved
+C00105,09-07-2021,Kerala,Thiruvananthapuram,Robbery,Male,43,Solved
+C00748,26-01-2021,Kerala,Kozhikode,Assault,Female,59,Pending
+C01916,11-02-2023,Maharashtra,Pune,Theft,Male,38,Solved
+C00879,13-11-2022,Karnataka,Bengaluru Urban,Fraud,Female,23,Solved
+C01551,07-09-2022,Telangana,Hyderabad,Fraud,Female,53,Solved
+C00282,12-03-2022,Kerala,Ernakulam,Theft,Female,28,Solved
+C00140,31-05-2022,Maharashtra,Mumbai City,Burglary,Male,53,Solved
+C00627,25-12-2024,Kerala,Thiruvananthapuram,Murder,Female,34,Pending
+C00415,06-01-2021,Karnataka,Bengaluru Urban,Cybercrime,Female,51,Solved
+C01359,04-02-2022,Telangana,Warangal,Assault,Female,62,Pending
+C00530,21-08-2022,Maharashtra,Mumbai City,Fraud,Female,40,Unknown
+C01280,06-11-2024,Tamil Nadu,Coimbatore,Burglary,Male,27,Solved
+C00919,16-05-2024,Delhi,New Delhi,Fraud,Male,44,Solved
+C01789,26-06-2021,Tamil Nadu,Coimbatore,Theft,Male,44,Solved
+C00070,12-03-2021,Kerala,Thiruvananthapuram,Theft,Male,30,Solved
+C00483,05-11-2021,Karnataka,Dakshina Kannada,Fraud,Male,22,Pending
+C01361,08-01-2024,Delhi,New Delhi,Murder,Male,22,Solved
+C00270,01-06-2024,Maharashtra,Mumbai City,Assault,Female,48,Solved
+C01428,19-04-2022,Delhi,New Delhi,Burglary,Female,29,Pending
+C00738,10-10-2022,Tamil Nadu,Coimbatore,Cybercrime,Female,32,Solved
+C00996,30-06-2024,Kerala,Kozhikode,Assault,Female,38,Pending
+C00818,15-01-2022,Delhi,New Delhi,Fraud,Female,43,Pending
+C01496,16-02-2025,Telangana,Warangal,Assault,Female,31,Solved
+C01515,11-09-2023,Kerala,Ernakulam,Assault,Male,13,Solved
+C00724,05-12-2023,Maharashtra,Nagpur,Assault,Male,25,Solved
+C01938,29-09-2025,Telangana,Hyderabad,Cybercrime,Male,74,Pending
+C00341,23-12-2022,Telangana,Hyderabad,Fraud,Female,56,Pending
+C00464,08-02-2021,Tamil Nadu,Coimbatore,Theft,Female,55,Solved
+C01437,21-06-2022,Karnataka,Mysuru,Fraud,Male,58,Solved
+C00543,15-02-2022,Tamil Nadu,Chengalpattu,Theft,Male,40,Pending
+C00853,15-11-2021,Tamil Nadu,Chennai,Theft,Female,74,Pending
+C01831,01-02-2022,Maharashtra,Pune,Burglary,Male,30,Pending
+C01308,08-11-2024,Tamil Nadu,Coimbatore,Murder,Female,58,Pending
+C00512,18-02-2022,Tamil Nadu,Coimbatore,Assault,Female,42,Solved
+C01921,31-01-2021,Kerala,Thiruvananthapuram,Murder,Female,36,Solved
+C01502,12-11-2025,Telangana,Hyderabad,Theft,Male,42,Pending
+C00698,18-11-2025,Kerala,Ernakulam,Assault,Female,56,Pending
+C00886,05-08-2023,Maharashtra,Mumbai City,Burglary,Male,41,Solved
+C01178,14-07-2023,Telangana,Hyderabad,Burglary,Male,55,Pending
+C00782,03-04-2023,Telangana,Warangal,Burglary,Male,43,Pending
+C00681,27-09-2021,Telangana,Hyderabad,Cybercrime,Female,18,Solved
+C01821,04-10-2024,Karnataka,Dakshina Kannada,Murder,Male,71,Pending
+C01997,02-04-2021,Tamil Nadu,Chengalpattu,Theft,Male,60,Solved
+C00334,24-01-2024,Telangana,Warangal,Cybercrime,Female,39,Solved
+C01208,21-12-2023,Delhi,New Delhi,Theft,Male,39,Solved
+C00128,26-11-2022,Delhi,South Delhi,Theft,Female,42,Solved
+C00860,28-07-2024,Kerala,Ernakulam,Fraud,Male,19,Pending
+C01887,24-02-2023,Delhi,South Delhi,Murder,Female,29,Solved
+C00954,19-10-2024,Karnataka,Mysuru,Assault,Female,11,Solved
+C01882,11-08-2023,Kerala,Thiruvananthapuram,Theft,Female,32,Solved
+C01285,28-09-2022,Maharashtra,Nagpur,Assault,Female,31,Solved
+C00444,12-02-2021,Kerala,Ernakulam,Assault,Female,14,Solved
+C00370,29-06-2021,Kerala,Ernakulam,Theft,Male,8,Pending
+C01673,10-03-2022,Tamil Nadu,Chengalpattu,Theft,Female,22,Pending
+C00119,05-05-2023,Maharashtra,Nagpur,Theft,Female,62,Solved
+C00856,15-06-2023,Maharashtra,Unknown,Fraud,Male,23,Pending
+C00460,11-03-2022,Tamil Nadu,Madurai,Assault,Female,43,Solved
+C01414,17-03-2024,Delhi,New Delhi,Theft,Male,46,Pending
+C00286,07-03-2024,Delhi,New Delhi,Theft,Female,33,Pending
+C00922,06-03-2023,Maharashtra,Pune,Theft,Male,40,Solved
+C00090,04-10-2023,Tamil Nadu,Chengalpattu,Assault,Female,33,Solved
+C01873,09-11-2021,Tamil Nadu,Chennai,Theft,Male,55,Pending
+C01319,03-03-2024,Kerala,Kozhikode,Theft,Male,22,Solved
+C01857,27-02-2024,Karnataka,Mysuru,Cybercrime,Male,60,Pending
+C01682,13-01-2024,Delhi,South Delhi,Cybercrime,Male,11,Pending
+C01748,16-06-2024,Karnataka,Mysuru,Kidnapping,Female,35,Solved
+C00217,04-12-2021,Tamil Nadu,Chennai,Theft,Male,21,Solved
+C01409,02-03-2022,Maharashtra,Pune,Cybercrime,Male,56,Pending
+C00649,21-03-2025,Telangana,Hyderabad,Robbery,Female,47,Solved
+C01304,23-10-2021,Maharashtra,Nagpur,Fraud,Female,26,Pending
+C01717,05-12-2021,Tamil Nadu,Chennai,Fraud,Female,40,Pending
+C00146,27-07-2025,Kerala,Ernakulam,Cybercrime,Male,31,Solved
+C00624,21-07-2023,Telangana,Hyderabad,Assault,Female,31,Pending
+C01262,30-01-2022,Kerala,Kozhikode,Cybercrime,Other,61,Pending
+C00616,05-07-2025,Tamil Nadu,Madurai,Murder,Male,72,Solved
+C01472,31-07-2024,Delhi,South Delhi,Assault,Female,49,Solved
+C00326,25-12-2022,Telangana,Hyderabad,Cybercrime,Female,9,Solved
+C01918,12-06-2024,Maharashtra,Mumbai City,Assault,Male,30,Solved
+C00787,02-08-2024,Karnataka,Mysuru,Theft,Male,41,Solved
+C01306,02-09-2023,Karnataka,Mysuru,Theft,Male,32,Solved
+C00387,24-03-2021,Telangana,Warangal,Theft,Male,24,Solved
+C01018,06-03-2024,Tamil Nadu,Chengalpattu,Cybercrime,Male,27,Solved
+C00407,29-08-2024,Telangana,Warangal,Fraud,Male,49,Solved
+C01608,17-11-2022,Maharashtra,Mumbai City,Assault,Male,57,Solved
+C01900,22-10-2022,Tamil Nadu,Chennai,Assault,Male,26,Solved
+C01005,20-03-2022,Tamil Nadu,Coimbatore,Cybercrime,Male,6,Pending
+C00442,21-04-2024,Kerala,Kozhikode,Theft,Male,31,Solved
+C00125,11-04-2021,Tamil Nadu,Chengalpattu,Theft,Female,34,Solved
+C01676,02-06-2024,Karnataka,Dakshina Kannada,Fraud,Female,66,Solved
+C01589,23-06-2022,Maharashtra,Nagpur,Fraud,Male,23,Pending
+C01863,25-06-2022,Maharashtra,Nagpur,Theft,Male,53,Solved
+C01175,19-10-2022,Kerala,Kozhikode,Robbery,Male,13,Solved
+C01877,01-01-2024,Karnataka,Mysuru,Assault,Female,47,Solved
+C00827,27-04-2025,Karnataka,Bengaluru Urban,Assault,Male,67,Solved
+C01199,14-06-2021,Kerala,Thiruvananthapuram,Assault,Unknown,54,Pending
+C00052,30-11-2021,Maharashtra,Nagpur,Cybercrime,Male,33,Solved
+C00431,22-11-2025,Delhi,New Delhi,Burglary,Female,57,Solved
+C00385,21-02-2021,Maharashtra,Nagpur,Fraud,Male,79,Solved
+C01135,05-02-2024,Maharashtra,Nagpur,Theft,Male,47,Pending
+C01497,12-01-2021,Maharashtra,Nagpur,Murder,Female,31,Solved
+C01185,06-05-2025,Delhi,New Delhi,Theft,Female,25,Solved
+C00829,03-10-2024,Telangana,Hyderabad,Assault,Female,28,Pending
+C01181,10-12-2023,Tamil Nadu,Chengalpattu,Cybercrime,Female,35,Pending
+C01832,02-10-2025,Kerala,Thiruvananthapuram,Fraud,Female,28,Solved
+C00020,24-02-2025,Telangana,Hyderabad,Assault,Female,66,Pending
+C00872,06-07-2025,Karnataka,Bengaluru Urban,Assault,Unknown,47,Pending
+C00220,30-08-2022,Telangana,Warangal,Theft,Male,48,Solved
+C01196,13-01-2021,Kerala,Kozhikode,Theft,Male,24,Solved
+C01878,07-01-2022,Kerala,Kozhikode,Robbery,Female,62,Pending
+C00492,26-03-2021,Telangana,Warangal,Burglary,Female,45,Pending
+C01815,25-09-2022,Tamil Nadu,Chengalpattu,Theft,Male,20,Pending
+C01171,30-08-2021,Karnataka,Mysuru,Theft,Male,68,Pending
+C01427,22-07-2025,Karnataka,Mysuru,Fraud,Male,47,Solved
+C01226,24-08-2023,Kerala,Ernakulam,Robbery,Male,26,Solved
+C01029,17-01-2024,Delhi,South Delhi,Assault,Male,78,Pending
+C00843,03-09-2023,Karnataka,Bengaluru Urban,Theft,Female,55,Solved
+C01598,10-04-2022,Tamil Nadu,Chennai,Fraud,Male,58,Pending
+C00469,16-07-2025,Telangana,Warangal,Theft,Female,32,Pending
+C00358,27-07-2024,Telangana,Hyderabad,Fraud,Male,7,Pending
+C00424,05-01-2022,Kerala,Ernakulam,Burglary,Male,57,Solved
+C00126,30-08-2023,Telangana,Hyderabad,Fraud,Male,42,Solved
+C01380,08-11-2022,Delhi,New Delhi,Theft,Female,58,Pending
+C01530,08-10-2023,Kerala,Thiruvananthapuram,Robbery,Female,58,Solved
+C00583,06-11-2024,Telangana,Warangal,Robbery,Female,15,Solved
+C01211,09-01-2024,Telangana,Hyderabad,Kidnapping,Female,25,Solved
+C00580,20-07-2023,Kerala,Kozhikode,Cybercrime,Male,30,Solved
+C00144,13-01-2021,Telangana,Hyderabad,Fraud,Female,30,Solved
+C01155,16-06-2025,Maharashtra,Mumbai City,Murder,Female,38,Solved
+C00354,18-04-2024,Delhi,South Delhi,Fraud,Female,18,Solved
+C01459,30-11-2025,Karnataka,Mysuru,Burglary,Female,53,Solved
+C00122,29-08-2024,Kerala,Kozhikode,Fraud,Male,44,Solved
+C01824,08-06-2024,Karnataka,Dakshina Kannada,Murder,Male,52,Solved
+C01692,16-07-2022,Tamil Nadu,Coimbatore,Cybercrime,Female,25,Solved
+C00287,04-08-2025,Delhi,New Delhi,Theft,Male,24,Solved
+C01675,20-02-2024,Telangana,Warangal,Theft,Male,47,Pending
+C00931,07-04-2022,Tamil Nadu,Coimbatore,Assault,Male,32,Solved
+C00938,07-09-2024,Maharashtra,Mumbai City,Fraud,Male,34,Solved
+C00129,13-11-2024,Telangana,Warangal,Robbery,Male,47,Solved
+C01927,20-05-2025,Kerala,Kozhikode,Murder,Male,44,Solved
+C00779,22-12-2022,Tamil Nadu,Chengalpattu,Murder,Male,30,Solved
+C01012,01-03-2022,Kerala,Ernakulam,Robbery,Male,61,Solved
+C01499,15-03-2022,Delhi,South Delhi,Fraud,Female,49,Solved
+C01902,21-04-2021,Delhi,South Delhi,Theft,Male,24,Solved
+C00785,09-08-2022,Kerala,Ernakulam,Theft,Female,70,Solved
+C01662,21-01-2023,Karnataka,Mysuru,Murder,Male,32,Solved
+C00491,07-02-2022,Tamil Nadu,Chennai,Assault,Female,31,Solved
+C01776,01-08-2024,Maharashtra,Nagpur,Theft,Female,53,Solved
+C01114,08-02-2024,Kerala,Kozhikode,Assault,Female,22,Solved
+C01907,11-03-2021,Kerala,Kozhikode,Cybercrime,Female,27,Solved
+C00609,07-01-2023,Tamil Nadu,Chennai,Fraud,Male,55,Solved
+C01847,14-03-2022,Telangana,Warangal,Cybercrime,Male,24,Solved
+C00789,19-07-2022,Tamil Nadu,Madurai,Assault,Male,64,Solved
+C00946,30-11-2023,Delhi,New Delhi,Assault,Female,60,Solved
+C01482,22-09-2021,Maharashtra,Pune,Theft,Male,34,Solved
+C01400,04-01-2022,Kerala,Ernakulam,Theft,Male,38,Solved
+C01370,13-06-2021,Maharashtra,Mumbai City,Burglary,Male,44,Solved
+C00239,27-10-2022,Delhi,New Delhi,Burglary,Male,40,Solved
+C01404,16-09-2021,Telangana,Hyderabad,Assault,Female,52,Pending
+C01524,25-08-2021,Kerala,Kozhikode,Burglary,Male,43,Solved
+C00041,09-05-2023,Delhi,New Delhi,Theft,Female,60,Solved
+C01354,27-02-2022,Maharashtra,Mumbai City,Theft,Female,31,Pending
+C01500,03-02-2022,Tamil Nadu,Coimbatore,Fraud,Male,36,Solved
+C00924,29-06-2023,Kerala,Ernakulam,Robbery,Female,18,Solved
+C01609,08-09-2024,Telangana,Hyderabad,Assault,Male,75,Pending
+C01109,22-05-2025,Karnataka,Dakshina Kannada,Assault,Male,24,Pending
+C00404,23-01-2021,Tamil Nadu,Chengalpattu,Kidnapping,Female,17,Pending
+C01777,20-12-2022,Tamil Nadu,Madurai,Assault,Female,58,Solved
+C01965,18-10-2022,Karnataka,Bengaluru Urban,Theft,Male,45,Pending
+C01340,31-12-2025,Telangana,Hyderabad,Robbery,Female,23,Solved
+C00295,11-06-2022,Karnataka,Mysuru,Theft,Male,22,Solved
+C00744,20-10-2022,Delhi,South Delhi,Theft,Female,30,Solved
+C01631,19-02-2025,Telangana,Unknown,Theft,Male,40,Solved
+C00084,05-05-2021,Maharashtra,Pune,Theft,Female,46,Solved
+C00215,20-08-2025,Telangana,Hyderabad,Fraud,Female,47,Solved
+C01245,07-01-2022,Tamil Nadu,Coimbatore,Burglary,Female,37,Solved
+C01816,22-03-2022,Kerala,Unknown,Theft,Female,26,Solved
+C01495,26-03-2025,Maharashtra,Nagpur,Theft,Male,29,Solved
+C00107,01-10-2023,Delhi,New Delhi,Theft,Female,63,Solved
+C00834,27-01-2021,Kerala,Kozhikode,Theft,Male,54,Solved
+C00097,13-06-2024,Maharashtra,Mumbai City,Fraud,Male,14,Pending
+C01794,07-01-2025,Delhi,South Delhi,Cybercrime,Male,31,Solved
+C01615,02-05-2024,Karnataka,Dakshina Kannada,Assault,Female,11,Solved
+C01879,09-09-2021,Delhi,New Delhi,Fraud,Unknown,43,Solved
+C00027,14-11-2024,Kerala,Kozhikode,Robbery,Female,28,Solved
+C00005,23-10-2021,Maharashtra,Nagpur,Theft,Male,53,Solved
+C01356,11-12-2024,Tamil Nadu,Chengalpattu,Assault,Female,37,Solved
+C01544,02-04-2025,Karnataka,Bengaluru Urban,Assault,Female,27,Solved
+C00042,12-05-2023,Delhi,New Delhi,Burglary,Female,10,Solved
+C01867,03-12-2024,Tamil Nadu,Chengalpattu,Burglary,Female,34,Solved
+C01283,11-04-2025,Maharashtra,Mumbai City,Assault,Male,63,Solved
+C00121,15-12-2025,Telangana,Warangal,Fraud,Other,63,Solved
+C01322,25-03-2022,Maharashtra,Mumbai City,Fraud,Male,45,Solved
+C00152,12-04-2023,Tamil Nadu,Madurai,Assault,Male,10,Solved
+C01739,06-12-2022,Kerala,Ernakulam,Assault,Female,26,Solved
+C00141,29-07-2021,Tamil Nadu,Chennai,Assault,Female,55,Pending
+C01394,14-10-2021,Karnataka,Bengaluru Urban,Theft,Male,62,Solved
+C01389,18-01-2021,Delhi,New Delhi,Fraud,Male,27,Solved
+C01076,17-03-2022,Delhi,New Delhi,Theft,Male,29,Solved
+C01569,07-12-2024,Kerala,Kozhikode,Burglary,Male,49,Solved
+C00109,18-08-2025,Tamil Nadu,Chengalpattu,Theft,Female,6,Solved
+C00230,26-04-2021,Telangana,Warangal,Theft,Male,9,Solved
+C01349,27-10-2022,Tamil Nadu,Chennai,Cybercrime,Female,54,Unknown
+C01531,22-07-2021,Delhi,South Delhi,Fraud,Male,72,Solved
+C01967,08-11-2022,Kerala,Ernakulam,Assault,Other,32,Solved
+C00508,07-09-2023,Telangana,Hyderabad,Fraud,Male,45,Solved
+C00392,16-03-2025,Karnataka,Bengaluru Urban,Assault,Female,77,Solved
+C01249,17-05-2023,Telangana,Hyderabad,Theft,Female,40,Solved
+C00381,21-01-2022,Karnataka,Dakshina Kannada,Robbery,Male,62,Pending
+C00450,07-10-2024,Karnataka,Mysuru,Robbery,Female,36,Pending
+C01947,17-10-2024,Delhi,South Delhi,Assault,Male,32,Pending
+C00069,03-07-2023,Karnataka,Bengaluru Urban,Theft,Female,69,Solved
+C00590,28-11-2021,Karnataka,Dakshina Kannada,Burglary,Male,38,Pending
+C01886,28-04-2023,Kerala,Ernakulam,Theft,Unknown,26,Solved
+C00752,05-12-2025,Karnataka,Bengaluru Urban,Cybercrime,Female,58,Solved
+C01800,09-01-2025,Delhi,New Delhi,Theft,Male,31,Solved
+C01473,28-08-2024,Delhi,South Delhi,Theft,Female,36,Pending
+C00711,23-07-2024,Kerala,Ernakulam,Fraud,Female,24,Pending
+C01817,04-08-2025,Tamil Nadu,Madurai,Fraud,Male,46,Solved
+C00388,21-02-2025,Maharashtra,Mumbai City,Burglary,Female,65,Solved
+C00815,18-02-2025,Delhi,New Delhi,Assault,Female,56,Solved
+C01559,07-02-2022,Karnataka,Mysuru,Fraud,Male,61,Pending
+C01124,20-10-2022,Karnataka,Dakshina Kannada,Burglary,Female,59,Solved
+C01072,29-11-2024,Maharashtra,Mumbai City,Burglary,Female,36,Solved
+C01984,13-03-2025,Kerala,Kozhikode,Fraud,Female,59,Solved
+C00135,15-12-2025,Maharashtra,Mumbai City,Kidnapping,Male,17,Solved
+C00117,25-02-2022,Tamil Nadu,Chengalpattu,Murder,Male,54,Solved
+C01168,15-02-2024,Delhi,New Delhi,Assault,Male,42,Pending
+C00652,29-11-2021,Tamil Nadu,Chengalpattu,Theft,Female,44,Solved
+C01652,06-06-2022,Kerala,Kozhikode,Fraud,Male,41,Pending
+C01843,25-02-2025,Karnataka,Bengaluru Urban,Assault,Male,37,Solved
+C01075,31-07-2023,Tamil Nadu,Madurai,Burglary,Female,37,Solved
+C00952,01-03-2025,Delhi,New Delhi,Burglary,Female,28,Solved
+C00599,29-11-2025,Tamil Nadu,Chennai,Fraud,Female,33,Pending
+C01221,16-11-2022,Kerala,Kozhikode,Theft,Female,38,Solved
+C01456,09-12-2022,Karnataka,Bengaluru Urban,Theft,Male,38,Pending
+C00086,13-02-2022,Delhi,South Delhi,Kidnapping,Female,10,Solved
+C01592,22-07-2025,Maharashtra,Nagpur,Theft,Female,52,Solved
+C01920,17-01-2021,Telangana,Warangal,Robbery,Male,27,Solved
+C00200,29-06-2021,Telangana,Warangal,Assault,Male,52,Solved
+C01922,17-09-2025,Maharashtra,Mumbai City,Robbery,Male,51,Pending
+C00171,03-11-2022,Telangana,Warangal,Theft,Female,19,Solved
+C01003,12-05-2021,Telangana,Warangal,Assault,Male,20,Solved
+C01201,24-01-2022,Telangana,Warangal,Burglary,Female,24,Solved
+C01539,25-08-2021,Kerala,Kozhikode,Burglary,Other,42,Pending
+C00506,31-05-2022,Telangana,Warangal,Theft,Male,52,Solved
+C00340,03-12-2023,Tamil Nadu,Coimbatore,Kidnapping,Female,64,Solved
+C01357,29-05-2021,Maharashtra,Mumbai City,Cybercrime,Female,28,Pending
+C01963,27-08-2021,Karnataka,Bengaluru Urban,Kidnapping,Male,43,Solved
+C00333,18-12-2025,Kerala,Thiruvananthapuram,Robbery,Female,27,Pending
+C00743,25-11-2022,Delhi,New Delhi,Theft,Male,53,Pending
+C00180,29-01-2021,Kerala,Ernakulam,Fraud,Male,15,Solved
+C01258,17-03-2023,Maharashtra,Mumbai City,Assault,Female,17,Solved
+C00477,04-04-2025,Karnataka,Mysuru,Fraud,Male,75,Solved
+C00160,30-08-2021,Karnataka,Mysuru,Burglary,Female,42,Solved
+C00228,02-08-2024,Tamil Nadu,Madurai,Burglary,Male,66,Solved
+C00037,24-01-2025,Tamil Nadu,Coimbatore,Theft,Male,21,Pending
+C00074,15-01-2025,Karnataka,Mysuru,Theft,Female,43,Solved
+C01696,05-12-2025,Delhi,South Delhi,Burglary,Female,28,Pending
+C01203,24-07-2022,Maharashtra,Mumbai City,Theft,Female,45,Solved
+C01561,04-11-2023,Tamil Nadu,Madurai,Assault,Male,17,Solved
+C00878,11-02-2021,Karnataka,Mysuru,Assault,Male,9,Solved
+C00560,13-10-2022,Tamil Nadu,Chengalpattu,Cybercrime,Male,51,Solved
+C00607,13-12-2024,Telangana,Warangal,Burglary,Male,16,Solved
+C00218,10-06-2023,Karnataka,Mysuru,Theft,Female,19,Solved
+C00503,10-12-2023,Karnataka,Bengaluru Urban,Burglary,Female,26,Solved
+C00915,11-12-2023,Kerala,Ernakulam,Assault,Male,69,Solved
+C01209,04-08-2021,Tamil Nadu,Madurai,Theft,Female,38,Solved
+C00221,13-10-2025,Kerala,Thiruvananthapuram,Fraud,Female,43,Pending
+C00157,29-05-2025,Telangana,Hyderabad,Burglary,Female,24,Solved
+C01341,03-03-2025,Telangana,Hyderabad,Theft,Male,36,Solved
+C01714,06-06-2023,Karnataka,Mysuru,Fraud,Female,70,Solved
+C01624,05-09-2025,Tamil Nadu,Chengalpattu,Fraud,Male,32,Pending
+C01282,20-11-2023,Delhi,New Delhi,Theft,Male,16,Solved
+C01119,20-12-2023,Tamil Nadu,Madurai,Burglary,Male,49,Solved
+C00257,10-02-2023,Delhi,New Delhi,Burglary,Female,41,Pending
+C01690,23-07-2024,Kerala,Thiruvananthapuram,Assault,Male,56,Solved
+C00521,15-10-2023,Tamil Nadu,Chennai,Cybercrime,Male,34,Pending
+C01605,09-06-2023,Karnataka,Mysuru,Fraud,Male,54,Solved
+C00772,26-12-2024,Delhi,New Delhi,Theft,Female,63,Solved
+C00967,16-05-2024,Karnataka,Mysuru,Kidnapping,Female,23,Solved
+C00733,07-05-2023,Telangana,Warangal,Burglary,Female,47,Solved
+C01954,22-07-2025,Maharashtra,Mumbai City,Cybercrime,Male,45,Pending
+C01903,14-06-2024,Tamil Nadu,Coimbatore,Theft,Male,46,Solved
+C00929,04-08-2023,Karnataka,Bengaluru Urban,Assault,Female,47,Solved
+C01298,12-12-2024,Kerala,Ernakulam,Cybercrime,Female,24,Solved
+C01365,01-02-2023,Maharashtra,Nagpur,Assault,Female,38,Pending
+C01302,25-06-2021,Maharashtra,Pune,Theft,Male,23,Solved
+C01145,13-11-2025,Maharashtra,Mumbai City,Theft,Male,41,Solved
+C00256,11-08-2025,Kerala,Thiruvananthapuram,Burglary,Female,51,Pending
+C01582,13-02-2022,Delhi,South Delhi,Assault,Male,31,Pending
+C00332,04-07-2022,Delhi,New Delhi,Assault,Female,21,Solved
+C00620,17-02-2022,Karnataka,Dakshina Kannada,Fraud,Female,28,Pending
+C01030,21-10-2023,Tamil Nadu,Coimbatore,Fraud,Unknown,15,Solved
+C01301,04-04-2022,Karnataka,Mysuru,Burglary,Male,42,Pending
+C01537,09-10-2022,Delhi,South Delhi,Assault,Male,57,Pending
+C00044,14-02-2024,Tamil Nadu,Chennai,Assault,Male,39,Pending
+C00883,14-01-2023,Maharashtra,Mumbai City,Robbery,Male,72,Solved
+C00532,08-10-2021,Tamil Nadu,Chennai,Cybercrime,Male,10,Pending
+C01062,15-02-2022,Maharashtra,Mumbai City,Burglary,Female,19,Pending
+C00629,26-02-2021,Maharashtra,Mumbai City,Cybercrime,Female,17,Pending
+C01332,09-11-2025,Telangana,Hyderabad,Assault,Male,24,Solved
+C00073,14-04-2024,Tamil Nadu,Coimbatore,Fraud,Female,58,Solved
+C00288,26-02-2021,Tamil Nadu,Chennai,Theft,Male,46,Solved
+C01819,22-04-2021,Tamil Nadu,Unknown,Assault,Female,39,Solved
+C00564,14-04-2021,Telangana,Warangal,Cybercrime,Male,47,Solved
+C01600,03-11-2021,Kerala,Ernakulam,Burglary,Male,31,Solved
+C01989,18-06-2022,Karnataka,Bengaluru Urban,Burglary,Male,35,Solved
+C01910,11-05-2024,Kerala,Thiruvananthapuram,Theft,Female,68,Pending
+C00814,31-08-2021,Maharashtra,Mumbai City,Fraud,Male,45,Solved
+C01913,14-03-2024,Kerala,Thiruvananthapuram,Cybercrime,Female,34,Pending
+C01586,06-04-2022,Tamil Nadu,Chennai,Theft,Male,72,Solved
+C00998,20-08-2024,Tamil Nadu,Coimbatore,Cybercrime,Male,31,Solved
+C01386,05-05-2024,Delhi,South Delhi,Fraud,Female,27,Solved
+C01825,05-07-2021,Tamil Nadu,Chengalpattu,Theft,Unknown,25,Solved
+C01768,03-11-2025,Karnataka,Bengaluru Urban,Theft,Female,34,Solved
+C00549,01-04-2024,Delhi,New Delhi,Assault,Female,33,Pending
+C01836,14-09-2021,Karnataka,Dakshina Kannada,Burglary,Male,49,Solved
+C01200,24-10-2023,Tamil Nadu,Chengalpattu,Burglary,Unknown,29,Solved
+C01233,17-04-2022,Tamil Nadu,Chengalpattu,Theft,Male,51,Pending
+C00822,08-07-2025,Maharashtra,Pune,Fraud,Female,25,Solved
+C01893,31-10-2021,Tamil Nadu,Coimbatore,Theft,Male,31,Solved
+C01648,26-10-2025,Karnataka,Bengaluru Urban,Assault,Male,33,Pending
+C00555,28-09-2023,Tamil Nadu,Coimbatore,Fraud,Male,49,Solved
+C01379,15-05-2024,Tamil Nadu,Madurai,Cybercrime,Female,50,Pending
+C01465,21-12-2025,Maharashtra,Pune,Theft,Male,10,Solved
+C00526,24-05-2022,Karnataka,Mysuru,Cybercrime,Female,26,Solved
+C01100,29-05-2022,Telangana,Hyderabad,Kidnapping,Female,45,Solved
+C00264,28-07-2021,Delhi,New Delhi,Fraud,Male,21,Solved
+C00597,19-07-2025,Delhi,South Delhi,Cybercrime,Male,34,Solved
+C01095,23-09-2025,Karnataka,Unknown,Assault,Male,24,Pending
+C00383,02-08-2022,Maharashtra,Pune,Assault,Female,50,Pending
+C00168,29-03-2025,Delhi,South Delhi,Theft,Female,27,Pending
+C01270,25-11-2021,Kerala,Ernakulam,Assault,Male,31,Pending
+C00098,16-12-2021,Kerala,Thiruvananthapuram,Assault,Male,26,Pending
+C00509,14-09-2024,Delhi,New Delhi,Burglary,Female,52,Solved
+C01329,22-02-2021,Delhi,South Delhi,Murder,Male,38,Solved
+C01853,18-06-2022,Delhi,South Delhi,Theft,Male,45,Solved
+C01194,23-09-2024,Delhi,South Delhi,Fraud,Female,38,Pending
+C01102,15-12-2023,Delhi,New Delhi,Theft,Female,72,Pending
+C00165,05-10-2022,Telangana,Hyderabad,Theft,Male,31,Pending
+C00413,19-05-2024,Karnataka,Dakshina Kannada,Burglary,Male,25,Solved
+C00546,07-09-2022,Telangana,Hyderabad,Theft,Male,35,Solved
+C00893,06-09-2024,Karnataka,Dakshina Kannada,Fraud,Male,45,Solved
+C00723,30-01-2022,Tamil Nadu,Coimbatore,Theft,Female,26,Solved
+C01968,01-10-2024,Karnataka,Dakshina Kannada,Assault,Male,49,Solved
+C00643,16-01-2021,Telangana,Hyderabad,Theft,Female,53,Solved
+C01969,30-12-2025,Karnataka,Mysuru,Theft,Female,40,Solved
+C00308,28-12-2024,Kerala,Ernakulam,Theft,Male,17,Solved
+C01085,27-04-2024,Kerala,Ernakulam,Assault,Male,10,Pending
+C00366,08-04-2024,Maharashtra,Mumbai City,Assault,Unknown,26,Solved
+C01166,21-06-2021,Kerala,Kozhikode,Fraud,Male,70,Solved
+C01453,14-08-2023,Telangana,Hyderabad,Burglary,Male,44,Pending
+C01518,18-10-2023,Delhi,New Delhi,Theft,Male,44,Solved
+C01324,13-04-2025,Delhi,New Delhi,Theft,Female,69,Pending
+C01571,06-05-2023,Karnataka,Dakshina Kannada,Assault,Male,18,Pending
+C01131,17-11-2021,Kerala,Kozhikode,Cybercrime,Female,40,Pending
+C00430,13-03-2022,Delhi,South Delhi,Assault,Female,33,Pending
+C00113,01-09-2023,Kerala,Kozhikode,Theft,Male,67,Pending
+C00697,12-06-2023,Tamil Nadu,Chennai,Murder,Female,16,Pending
+C00154,14-12-2022,Kerala,Thiruvananthapuram,Theft,Male,16,Solved
+C00225,23-11-2025,Telangana,Hyderabad,Robbery,Male,9,Pending
+C00438,09-04-2025,Telangana,Warangal,Murder,Male,30,Solved
+C01295,01-05-2021,Tamil Nadu,Chengalpattu,Robbery,Male,59,Solved
+C01799,02-04-2024,Maharashtra,Mumbai City,Theft,Female,33,Solved
+C01323,25-05-2023,Telangana,Warangal,Assault,Male,31,Solved
+C00889,26-01-2023,Kerala,Ernakulam,Assault,Male,28,Pending
+C00518,29-12-2025,Kerala,Ernakulam,Assault,Male,37,Pending
+C01813,10-08-2021,Karnataka,Mysuru,Assault,Male,17,Solved
+C00675,26-08-2023,Tamil Nadu,Chengalpattu,Burglary,Male,39,Solved
+C00470,03-07-2024,Tamil Nadu,Coimbatore,Theft,Female,24,Pending
+C01259,02-09-2023,Delhi,South Delhi,Robbery,Female,17,Solved
+C00036,12-11-2022,Telangana,Hyderabad,Cybercrime,Female,32,Solved
+C00816,10-03-2021,Delhi,South Delhi,Assault,Male,56,Pending
+C01343,03-06-2021,Maharashtra,Nagpur,Fraud,Male,35,Pending
+C00554,07-05-2022,Kerala,Kozhikode,Cybercrime,Male,59,Solved
+C01362,11-11-2024,Karnataka,Bengaluru Urban,Burglary,Female,44,Solved
+C01001,25-09-2025,Kerala,Kozhikode,Murder,Male,31,Solved
+C00603,13-03-2022,Kerala,Thiruvananthapuram,Fraud,Female,16,Solved
+C01550,28-05-2024,Maharashtra,Nagpur,Cybercrime,Female,29,Solved
+C00958,09-06-2023,Kerala,Thiruvananthapuram,Theft,Female,41,Solved
+C00405,29-02-2024,Telangana,Warangal,Theft,Male,33,Solved
+C01120,09-02-2024,Delhi,New Delhi,Burglary,Female,21,Solved
+C00871,19-04-2023,Karnataka,Unknown,Assault,Female,59,Pending
+C01138,13-09-2025,Delhi,South Delhi,Burglary,Female,38,Solved
+C00080,12-09-2024,Tamil Nadu,Chennai,Fraud,Male,53,Pending
+C00236,10-02-2023,Telangana,Warangal,Kidnapping,Female,35,Pending
+C01309,20-02-2021,Maharashtra,Mumbai City,Theft,Male,28,Solved
+C01928,17-01-2024,Tamil Nadu,Madurai,Theft,Male,11,Pending
+C01097,04-07-2023,Karnataka,Dakshina Kannada,Theft,Male,34,Pending
+C01327,09-05-2022,Tamil Nadu,Chengalpattu,Burglary,Female,20,Solved
+C00619,24-11-2023,Telangana,Hyderabad,Assault,Male,46,Solved
+C00517,09-08-2021,Tamil Nadu,Chengalpattu,Robbery,Female,34,Pending
+C01046,01-02-2025,Kerala,Ernakulam,Kidnapping,Male,11,Solved
+C00045,14-12-2025,Tamil Nadu,Chennai,Theft,Male,50,Solved
+C00755,11-04-2022,Tamil Nadu,Madurai,Theft,Male,48,Solved
+C01215,21-08-2023,Telangana,Hyderabad,Burglary,Male,19,Solved
+C00766,11-01-2023,Delhi,New Delhi,Robbery,Male,11,Solved
+C01460,26-12-2024,Maharashtra,Pune,Theft,Male,15,Solved
+C01706,30-01-2023,Karnataka,Bengaluru Urban,Burglary,Male,13,Solved
+C01702,14-10-2022,Kerala,Thiruvananthapuram,Robbery,Male,57,Solved
+C00429,09-05-2025,Karnataka,Dakshina Kannada,Theft,Male,31,Solved
+C01603,27-07-2021,Karnataka,Bengaluru Urban,Burglary,Female,26,Solved
+C00780,14-12-2024,Karnataka,Dakshina Kannada,Cybercrime,Female,35,Pending
+C01788,12-01-2025,Telangana,Hyderabad,Burglary,Male,34,Solved
+C00618,01-12-2022,Kerala,Kozhikode,Theft,Male,28,Solved
+C00310,08-04-2024,Kerala,Thiruvananthapuram,Theft,Male,48,Solved
+C00972,06-04-2023,Kerala,Thiruvananthapuram,Theft,Female,35,Solved
+C00761,12-01-2022,Tamil Nadu,Madurai,Cybercrime,Female,30,Solved
+C01760,26-03-2022,Maharashtra,Nagpur,Burglary,Other,19,Solved
+C01474,25-02-2021,Maharashtra,Pune,Assault,Female,18,Pending
+C01929,22-07-2021,Kerala,Kozhikode,Assault,Female,16,Solved
+C00032,07-12-2022,Delhi,South Delhi,Cybercrime,Female,30,Pending
+C01839,29-12-2025,Tamil Nadu,Chennai,Assault,Male,43,Solved
+C01265,22-06-2023,Delhi,New Delhi,Burglary,Male,49,Pending
+C01654,04-11-2023,Telangana,Hyderabad,Assault,Male,55,Solved
+C00805,26-01-2022,Maharashtra,Pune,Kidnapping,Male,44,Solved
+C01996,30-10-2022,Maharashtra,Mumbai City,Cybercrime,Male,38,Solved
+C00479,13-08-2025,Kerala,Thiruvananthapuram,Assault,Male,36,Pending
+C01681,10-04-2024,Maharashtra,Nagpur,Kidnapping,Male,45,Solved
+C01593,04-12-2025,Tamil Nadu,Madurai,Assault,Male,45,Solved
+C01664,31-03-2023,Kerala,Kozhikode,Fraud,Female,25,Solved
+C00670,04-07-2022,Tamil Nadu,Coimbatore,Robbery,Male,38,Solved
+C00313,17-03-2021,Karnataka,Bengaluru Urban,Fraud,Female,56,Solved
+C00345,19-11-2024,Maharashtra,Pune,Assault,Male,30,Solved
+C01088,28-08-2021,Maharashtra,Mumbai City,Theft,Female,51,Solved
+C01666,08-04-2025,Kerala,Kozhikode,Assault,Male,24,Solved
+C01125,23-12-2023,Telangana,Warangal,Fraud,Male,39,Solved
+C00849,29-07-2021,Tamil Nadu,Coimbatore,Burglary,Male,44,Solved
+C01741,10-07-2025,Tamil Nadu,Chennai,Theft,Male,40,Solved
+C00727,21-08-2025,Karnataka,Dakshina Kannada,Fraud,Female,52,Solved
+C01189,07-03-2024,Maharashtra,Pune,Theft,Male,29,Solved
+C01732,19-05-2021,Karnataka,Bengaluru Urban,Cybercrime,Female,28,Solved
+C00663,03-01-2024,Tamil Nadu,Chennai,Theft,Male,39,Pending
+C01130,07-04-2022,Tamil Nadu,Chennai,Fraud,Female,63,Solved
+C00300,08-02-2024,Maharashtra,Mumbai City,Assault,Male,33,Solved
+C01958,13-10-2024,Delhi,South Delhi,Burglary,Female,41,Solved
+C01247,25-01-2024,Maharashtra,Pune,Assault,Female,40,Solved
+C00534,31-12-2023,Kerala,Ernakulam,Theft,Female,24,Solved
+C01590,20-04-2022,Tamil Nadu,Chengalpattu,Assault,Male,19,Pending
+C00904,29-12-2021,Tamil Nadu,Chennai,Theft,Female,34,Pending
+C00364,26-12-2022,Kerala,Thiruvananthapuram,Theft,Male,18,Pending
+C00467,09-05-2025,Tamil Nadu,Madurai,Fraud,Female,46,Solved
+C00992,23-09-2024,Maharashtra,Nagpur,Theft,Female,54,Pending
+C00311,24-04-2021,Telangana,Warangal,Assault,Female,57,Solved
+C00510,16-02-2022,Delhi,New Delhi,Burglary,Male,23,Pending
+C00756,03-08-2024,Maharashtra,Pune,Assault,Male,31,Solved
+C00770,05-12-2021,Telangana,Hyderabad,Burglary,Male,54,Solved
+C01424,18-08-2021,Maharashtra,Mumbai City,Burglary,Unknown,70,Pending
+C00721,01-07-2025,Tamil Nadu,Chengalpattu,Theft,Female,23,Pending
+C01572,24-12-2021,Karnataka,Bengaluru Urban,Assault,Female,75,Solved
+C01747,04-09-2022,Karnataka,Mysuru,Fraud,Male,52,Solved
+C01566,22-06-2024,Tamil Nadu,Chengalpattu,Fraud,Male,36,Solved
+C00700,05-12-2023,Karnataka,Dakshina Kannada,Theft,Male,60,Solved
+C00449,14-10-2025,Delhi,New Delhi,Assault,Female,32,Solved
+C00734,03-08-2021,Tamil Nadu,Chengalpattu,Theft,Female,20,Pending
+C00208,03-12-2024,Kerala,Ernakulam,Burglary,Male,43,Solved
+C00183,01-04-2021,Tamil Nadu,Chennai,Burglary,Male,26,Solved
+C00142,01-12-2025,Tamil Nadu,Madurai,Theft,Male,41,Pending
+C01108,05-04-2021,Maharashtra,Pune,Theft,Female,19,Solved
+C00201,16-10-2022,Karnataka,Mysuru,Assault,Male,26,Solved
+C01464,26-08-2022,Delhi,New Delhi,Theft,Female,47,Pending
+C00434,25-12-2022,Delhi,New Delhi,Assault,Male,41,Solved
+C01700,11-01-2024,Tamil Nadu,Chengalpattu,Theft,Female,69,Pending
+C00210,26-06-2021,Telangana,Warangal,Robbery,Male,24,Solved
+C01778,21-10-2023,Tamil Nadu,Chengalpattu,Fraud,Female,34,Solved
+C01479,17-08-2025,Maharashtra,Mumbai City,Assault,Male,36,Solved
+C00241,09-05-2025,Kerala,Thiruvananthapuram,Assault,Male,61,Pending
+C01534,22-07-2025,Kerala,Ernakulam,Assault,Male,56,Solved
+C00359,09-01-2021,Delhi,South Delhi,Assault,Male,10,Solved
+C00646,23-01-2023,Tamil Nadu,Madurai,Assault,Female,21,Solved
+C00687,19-06-2023,Karnataka,Bengaluru Urban,Cybercrime,Male,29,Solved
+C01148,03-10-2025,Delhi,New Delhi,Assault,Female,29,Solved
+C01004,24-03-2021,Telangana,Hyderabad,Cybercrime,Male,49,Solved
+C00702,19-10-2024,Karnataka,Bengaluru Urban,Fraud,Male,45,Solved
+C00446,18-12-2023,Delhi,New Delhi,Kidnapping,Male,39,Pending
+C01463,24-09-2021,Maharashtra,Pune,Kidnapping,Female,44,Solved
+C00966,03-09-2025,Kerala,Thiruvananthapuram,Cybercrime,Male,51,Solved
+C01492,06-03-2023,Delhi,New Delhi,Theft,Female,30,Solved
+C01476,23-12-2021,Kerala,Ernakulam,Burglary,Male,39,Pending
+C00825,10-04-2025,Maharashtra,Nagpur,Assault,Male,18,Solved
+C00112,03-01-2021,Delhi,New Delhi,Burglary,Other,27,Solved
+C00514,20-08-2024,Maharashtra,Nagpur,Cybercrime,Unknown,31,Solved
+C01801,15-12-2023,Delhi,New Delhi,Theft,Male,35,Pending
+C01657,21-11-2021,Delhi,South Delhi,Theft,Female,41,Solved
+C00550,07-02-2023,Tamil Nadu,Coimbatore,Assault,Female,17,Solved
+C01167,02-06-2024,Kerala,Thiruvananthapuram,Burglary,Female,36,Solved
+C01667,26-07-2023,Telangana,Warangal,Theft,Male,56,Solved
+C01020,10-02-2023,Karnataka,Dakshina Kannada,Theft,Female,48,Pending
+C00465,17-05-2023,Karnataka,Mysuru,Burglary,Female,39,Solved
+C01835,06-05-2022,Tamil Nadu,Coimbatore,Assault,Male,46,Pending
+C01222,06-03-2025,Tamil Nadu,Madurai,Assault,Female,28,Pending
+C01658,18-11-2025,Telangana,Hyderabad,Fraud,Female,29,Solved
+C01094,02-11-2022,Tamil Nadu,Chennai,Theft,Male,42,Solved
+C01670,09-12-2024,Telangana,Warangal,Assault,Male,18,Solved
+C01351,11-04-2024,Telangana,Warangal,Theft,Male,49,Solved
+C00753,14-06-2025,Tamil Nadu,Chengalpattu,Murder,Male,35,Pending
+C01854,03-04-2024,Telangana,Warangal,Cybercrime,Female,21,Solved
+C01016,21-08-2022,Karnataka,Dakshina Kannada,Theft,Male,34,Solved
+C00028,26-11-2024,Tamil Nadu,Madurai,Burglary,Female,30,Solved
+C00302,22-08-2021,Maharashtra,Mumbai City,Kidnapping,Male,60,Solved
+C00950,01-04-2022,Delhi,New Delhi,Cybercrime,Female,41,Solved
+C00865,22-09-2024,Maharashtra,Nagpur,Theft,Female,27,Pending
+C00322,01-10-2024,Kerala,Kozhikode,Assault,Male,66,Solved
+C01588,21-04-2024,Maharashtra,Nagpur,Theft,Female,34,Pending
+C01742,08-04-2023,Kerala,Kozhikode,Burglary,Female,27,Solved
+C00265,20-01-2021,Tamil Nadu,Chennai,Kidnapping,Female,25,Solved
+C00344,03-11-2021,Delhi,South Delhi,Cybercrime,Male,42,Solved
+C00981,17-12-2024,Telangana,Hyderabad,Theft,Male,44,Solved
+C01805,28-09-2023,Karnataka,Dakshina Kannada,Fraud,Female,71,Solved
+C01911,14-08-2025,Maharashtra,Mumbai City,Cybercrime,Female,31,Solved
+C00602,29-12-2024,Kerala,Ernakulam,Burglary,Female,44,Pending
+C01129,12-10-2021,Telangana,Warangal,Fraud,Female,46,Pending
+C01411,21-07-2021,Telangana,Warangal,Assault,Female,46,Solved
+C01513,23-04-2025,Telangana,Warangal,Theft,Female,42,Solved
+C00222,19-01-2025,Telangana,Hyderabad,Fraud,Female,34,Solved
+C01368,02-09-2025,Telangana,Hyderabad,Cybercrime,Female,45,Solved
+C01744,22-08-2025,Kerala,Thiruvananthapuram,Fraud,Female,68,Solved
+C01292,30-03-2024,Tamil Nadu,Coimbatore,Assault,Male,56,Solved
+C00511,26-10-2022,Karnataka,Mysuru,Theft,Female,18,Solved
+C00864,19-04-2024,Delhi,New Delhi,Burglary,Female,20,Solved
+C00974,21-12-2025,Tamil Nadu,Chennai,Cybercrime,Female,42,Solved
+C00269,07-11-2024,Telangana,Hyderabad,Assault,Male,41,Pending
+C00162,17-02-2021,Kerala,Ernakulam,Burglary,Male,26,Pending
+C01111,23-06-2021,Tamil Nadu,Chengalpattu,Assault,Male,34,Pending
+C00081,02-02-2025,Kerala,Ernakulam,Theft,Female,35,Pending
+C01432,07-05-2023,Telangana,Hyderabad,Kidnapping,Male,25,Solved
+C00361,22-03-2024,Kerala,Ernakulam,Assault,Male,22,Pending
+C00040,27-02-2021,Kerala,Thiruvananthapuram,Theft,Male,50,Unknown
+C01037,14-05-2021,Delhi,New Delhi,Assault,Male,27,Solved
+C00947,04-02-2021,Delhi,South Delhi,Theft,Female,44,Pending
+C00830,23-12-2024,Kerala,Kozhikode,Theft,Male,39,Solved
+C00343,19-11-2025,Maharashtra,Mumbai City,Theft,Female,40,Solved
+C00881,24-08-2023,Kerala,Kozhikode,Cybercrime,Female,20,Solved
+C00111,23-07-2021,Tamil Nadu,Chennai,Assault,Female,23,Solved
+C01466,13-12-2021,Delhi,New Delhi,Murder,Male,36,Solved
+C01738,08-03-2025,Kerala,Kozhikode,Fraud,Male,37,Solved
+C00312,19-04-2023,Tamil Nadu,Chengalpattu,Theft,Female,26,Solved
+C00891,06-03-2022,Delhi,New Delhi,Cybercrime,Male,30,Solved
+C01792,21-04-2022,Maharashtra,Nagpur,Cybercrime,Male,17,Pending
+C01660,01-05-2022,Karnataka,Bengaluru Urban,Fraud,Male,41,Solved
+C01033,17-12-2023,Kerala,Kozhikode,Assault,Male,39,Solved
+C01084,01-06-2024,Karnataka,Bengaluru Urban,Assault,Male,19,Solved
+C01294,08-09-2023,Telangana,Hyderabad,Theft,Female,17,Solved
+C00885,06-07-2022,Karnataka,Mysuru,Cybercrime,Male,73,Solved
+C01712,08-05-2025,Delhi,South Delhi,Theft,Male,60,Solved
+C01629,07-08-2025,Telangana,Hyderabad,Fraud,Male,47,Solved
+C00133,02-08-2023,Karnataka,Mysuru,Cybercrime,Female,37,Solved
+C00844,05-05-2022,Delhi,New Delhi,Burglary,Male,16,Solved
+C01783,31-03-2024,Delhi,South Delhi,Fraud,Male,37,Solved
+C01848,11-10-2025,Delhi,New Delhi,Burglary,Female,15,Pending
+C01436,11-01-2021,Kerala,Kozhikode,Robbery,Male,56,Solved
+C01779,18-05-2022,Tamil Nadu,Chengalpattu,Theft,Male,65,Solved
+C00252,23-08-2022,Karnataka,Mysuru,Cybercrime,Male,36,Solved
+C00408,16-09-2025,Maharashtra,Mumbai City,Assault,Male,43,Pending
+C00774,01-08-2023,Karnataka,Bengaluru Urban,Fraud,Other,30,Pending
+C01827,23-04-2023,Tamil Nadu,Madurai,Theft,Male,21,Pending
+C00213,09-02-2024,Telangana,Warangal,Theft,Male,50,Solved
+C01376,07-01-2024,Kerala,Kozhikode,Fraud,Male,28,Pending
+C01416,04-09-2022,Tamil Nadu,Chennai,Theft,Female,38,Solved
+C01514,17-04-2023,Kerala,Kozhikode,Theft,Female,22,Pending
+C01645,12-11-2025,Telangana,Warangal,Theft,Male,34,Pending
+C00296,19-10-2024,Kerala,Ernakulam,Assault,Female,52,Solved
+C01898,21-01-2024,Kerala,Ernakulam,Fraud,Male,60,Solved
+C01054,29-03-2021,Telangana,Warangal,Assault,Female,27,Solved
+C00819,20-11-2022,Karnataka,Bengaluru Urban,Theft,Female,35,Pending
+C01737,22-05-2021,Kerala,Ernakulam,Fraud,Male,37,Solved
+C01110,09-08-2024,Delhi,South Delhi,Assault,Male,17,Pending
+C00660,08-03-2025,Telangana,Warangal,Fraud,Male,26,Solved
+C01890,27-09-2021,Karnataka,Mysuru,Fraud,Female,35,Solved
+C01450,08-04-2025,Tamil Nadu,Chengalpattu,Assault,Male,34,Solved
+C01126,15-07-2022,Maharashtra,Mumbai City,Robbery,Female,36,Solved
+C00130,14-05-2021,Telangana,Hyderabad,Cybercrime,Male,47,Solved
+C00714,24-05-2021,Tamil Nadu,Chennai,Cybercrime,Male,26,Solved
+C00812,24-07-2022,Karnataka,Mysuru,Theft,Male,36,Solved
+C01182,10-06-2025,Tamil Nadu,Chennai,Theft,Male,58,Solved
+C00367,17-10-2025,Delhi,New Delhi,Assault,Female,53,Solved
+C01289,26-12-2022,Kerala,Kozhikode,Theft,Male,58,Pending
+C00867,20-01-2024,Maharashtra,Pune,Assault,Female,12,Solved
+C00504,01-08-2023,Telangana,Hyderabad,Fraud,Female,60,Pending
+C00422,01-04-2022,Kerala,Kozhikode,Fraud,Female,21,Solved
+C00317,01-07-2021,Kerala,Ernakulam,Burglary,Male,29,Solved
+C01299,17-10-2024,Karnataka,Mysuru,Theft,Female,62,Solved
+C01485,03-12-2024,Maharashtra,Nagpur,Robbery,Male,21,Solved
+C01422,17-10-2024,Kerala,Ernakulam,Assault,Male,35,Solved
+C00414,03-04-2023,Telangana,Hyderabad,Kidnapping,Female,35,Solved
+C01035,26-07-2022,Telangana,Warangal,Assault,Male,23,Solved
+C01346,05-10-2022,Karnataka,Bengaluru Urban,Burglary,Male,34,Solved
+C00096,29-11-2025,Maharashtra,Nagpur,Burglary,Female,14,Pending
+C01345,13-03-2021,Tamil Nadu,Chennai,Theft,Female,8,Solved
+C00035,03-09-2021,Telangana,Warangal,Cybercrime,Female,35,Solved
+C00132,02-07-2025,Tamil Nadu,Madurai,Cybercrime,Female,41,Solved
+C00887,24-11-2021,Maharashtra,Mumbai City,Kidnapping,Female,49,Pending
+C01975,06-10-2021,Kerala,Thiruvananthapuram,Fraud,Male,23,Solved
+C01192,07-11-2025,Telangana,Warangal,Fraud,Female,22,Solved
+C01935,04-02-2024,Tamil Nadu,Coimbatore,Burglary,Male,47,Solved
+C00875,11-01-2022,Telangana,Hyderabad,Assault,Male,45,Solved
+C01564,12-03-2023,Delhi,New Delhi,Burglary,Male,57,Solved
+C00127,13-03-2021,Maharashtra,Pune,Theft,Female,26,Pending
+C01804,15-07-2022,Tamil Nadu,Coimbatore,Kidnapping,Female,45,Pending
+C01023,22-10-2023,Telangana,Hyderabad,Assault,Other,11,Pending
+C01444,17-11-2024,Karnataka,Bengaluru Urban,Cybercrime,Female,36,Solved
+C01022,19-11-2025,Karnataka,Dakshina Kannada,Assault,Female,21,Pending
+C00542,30-05-2021,Delhi,South Delhi,Burglary,Male,51,Pending
+C01820,30-07-2024,Kerala,Ernakulam,Murder,Female,53,Solved
+C01721,18-06-2025,Telangana,Hyderabad,Kidnapping,Male,36,Pending
+C00120,05-05-2024,Tamil Nadu,Coimbatore,Assault,Female,23,Solved
+C00548,10-03-2025,Tamil Nadu,Chennai,Cybercrime,Unknown,35,Solved
+C00245,16-02-2024,Maharashtra,Mumbai City,Burglary,Female,46,Solved
+C00331,20-08-2021,Karnataka,Mysuru,Assault,Male,15,Pending
+C00688,04-04-2023,Tamil Nadu,Chennai,Fraud,Male,66,Solved
+C00077,09-08-2024,Telangana,Hyderabad,Theft,Male,43,Pending
+C00653,10-09-2025,Delhi,South Delhi,Theft,Male,33,Solved
+C01132,10-01-2021,Karnataka,Bengaluru Urban,Fraud,Male,48,Solved
+C01413,28-03-2025,Kerala,Kozhikode,Burglary,Female,20,Pending
+C00398,03-05-2022,Maharashtra,Nagpur,Theft,Male,34,Pending
+C01950,07-11-2021,Kerala,Ernakulam,Burglary,Male,28,Solved
+C00314,23-11-2023,Maharashtra,Mumbai City,Theft,Female,53,Pending
+C01841,26-07-2022,Karnataka,Mysuru,Cybercrime,Female,43,Solved
+C00007,14-10-2023,Kerala,Kozhikode,Burglary,Female,35,Pending
+C00360,17-10-2023,Kerala,Kozhikode,Burglary,Female,60,Solved
+C01687,08-06-2022,Maharashtra,Pune,Assault,Male,46,Pending
+C01780,24-08-2022,Karnataka,Mysuru,Burglary,Female,34,Solved
+C01490,05-11-2021,Telangana,Warangal,Theft,Male,27,Pending
+C01191,20-12-2023,Delhi,New Delhi,Burglary,Male,26,Solved
+C01528,15-11-2024,Kerala,Kozhikode,Burglary,Female,47,Pending
+C00260,26-02-2024,Karnataka,Dakshina Kannada,Theft,Male,33,Solved
+C00440,13-05-2024,Telangana,Warangal,Cybercrime,Female,46,Solved
+C00659,05-01-2025,Maharashtra,Mumbai City,Kidnapping,Male,34,Pending
+C01540,15-10-2021,Tamil Nadu,Chengalpattu,Murder,Female,41,Solved
+C01127,07-09-2024,Kerala,Thiruvananthapuram,Theft,Female,37,Solved
+C01931,27-09-2023,Delhi,South Delhi,Theft,Male,18,Solved
+C01734,24-02-2023,Karnataka,Dakshina Kannada,Theft,Male,65,Solved
+C00305,01-09-2025,Tamil Nadu,Madurai,Theft,Female,34,Solved
+C00100,10-08-2024,Kerala,Ernakulam,Theft,Male,53,Solved
+C01170,28-08-2024,Delhi,New Delhi,Theft,Male,72,Solved
+C01634,15-11-2023,Telangana,Hyderabad,Assault,Female,31,Solved
+C01080,07-02-2025,Tamil Nadu,Coimbatore,Assault,Male,49,Solved
+C00640,05-04-2025,Tamil Nadu,Chennai,Theft,Female,22,Solved
+C00906,27-09-2021,Tamil Nadu,Madurai,Assault,Female,11,Pending
+C00651,17-12-2024,Karnataka,Bengaluru Urban,Theft,Male,30,Solved
+C01065,27-02-2023,Telangana,Warangal,Assault,Female,28,Solved
+C01277,01-09-2024,Telangana,Warangal,Assault,Female,55,Pending
+C01489,18-01-2023,Maharashtra,Mumbai City,Theft,Female,36,Solved
+C01587,12-08-2022,Delhi,New Delhi,Robbery,Female,26,Solved
+C01585,28-06-2021,Delhi,New Delhi,Assault,Male,21,Solved
+C01152,20-02-2021,Maharashtra,Pune,Theft,Male,40,Solved
+C01103,05-01-2021,Karnataka,Dakshina Kannada,Fraud,Male,16,Solved
+C01736,21-06-2025,Karnataka,Mysuru,Burglary,Female,76,Solved
+C01855,24-10-2024,Tamil Nadu,Chennai,Fraud,Female,55,Solved
+C00873,26-09-2023,Kerala,Ernakulam,Assault,Male,36,Pending
+C01576,15-02-2025,Karnataka,Mysuru,Fraud,Female,17,Pending
+C00676,30-08-2021,Maharashtra,Pune,Assault,Male,25,Solved
+C00237,04-01-2023,Karnataka,Bengaluru Urban,Fraud,Male,36,Solved
+C00988,05-02-2023,Maharashtra,Mumbai City,Burglary,Female,9,Solved
+C01015,25-12-2023,Maharashtra,Pune,Fraud,Male,31,Solved
+C00114,24-04-2021,Karnataka,Bengaluru Urban,Theft,Female,43,Solved
+C01047,31-01-2022,Telangana,Hyderabad,Theft,Female,19,Pending
+C00612,28-11-2022,Telangana,Warangal,Burglary,Male,36,Pending
+C00773,26-06-2023,Tamil Nadu,Chennai,Cybercrime,Female,39,Solved
+C01596,06-07-2022,Maharashtra,Nagpur,Fraud,Female,61,Solved
+C01613,01-05-2025,Delhi,New Delhi,Cybercrime,Female,31,Pending
+C01874,11-11-2025,Karnataka,Bengaluru Urban,Robbery,Male,26,Solved
+C01146,13-01-2021,Karnataka,Dakshina Kannada,Assault,Male,41,Solved
+C01504,14-04-2024,Maharashtra,Nagpur,Fraud,Male,25,Solved
+C00179,10-04-2024,Maharashtra,Pune,Burglary,Male,42,Solved
+C01567,05-04-2025,Maharashtra,Pune,Theft,Male,16,Solved
+C01287,16-01-2023,Telangana,Warangal,Kidnapping,Male,40,Solved
+C01024,06-02-2023,Maharashtra,Mumbai City,Assault,Male,75,Pending
+C01573,16-04-2024,Telangana,Warangal,Theft,Female,72,Pending
+C00457,15-02-2022,Maharashtra,Nagpur,Assault,Male,18,Solved
+C00751,31-12-2024,Delhi,South Delhi,Fraud,Male,60,Solved
+C00153,10-07-2025,Telangana,Warangal,Theft,Female,31,Solved
+C00851,11-02-2022,Tamil Nadu,Chengalpattu,Theft,Female,75,Solved
+C00625,19-06-2021,Maharashtra,Pune,Cybercrime,Male,54,Solved
+C01859,15-10-2023,Tamil Nadu,Chennai,Burglary,Male,49,Solved
+C01759,16-01-2025,Maharashtra,Pune,Assault,Male,25,Solved
+C01851,03-08-2021,Telangana,Hyderabad,Fraud,Female,40,Solved
+C01508,07-11-2023,Delhi,South Delhi,Murder,Male,53,Pending
+C01511,28-10-2022,Tamil Nadu,Madurai,Burglary,Female,65,Solved
+C01641,09-01-2024,Kerala,Thiruvananthapuram,Robbery,Female,19,Solved
+C01745,12-05-2025,Maharashtra,Nagpur,Fraud,Male,40,Solved
+C00523,15-10-2021,Delhi,South Delhi,Cybercrime,Female,21,Solved
+C00911,28-03-2022,Kerala,Thiruvananthapuram,Theft,Female,37,Solved
+C00863,30-09-2022,Kerala,Kozhikode,Theft,Female,20,Solved
+C01936,07-07-2021,Karnataka,Bengaluru Urban,Burglary,Female,56,Solved
+C00961,16-07-2021,Telangana,Warangal,Fraud,Male,36,Solved
+C01983,07-08-2022,Karnataka,Dakshina Kannada,Assault,Male,34,Solved
+C00682,20-05-2021,Karnataka,Bengaluru Urban,Fraud,Male,26,Solved
+C01818,21-10-2022,Maharashtra,Mumbai City,Fraud,Female,43,Pending
+C01325,24-12-2023,Karnataka,Bengaluru Urban,Fraud,Female,52,Solved
+C01098,18-04-2024,Kerala,Ernakulam,Assault,Female,47,Solved
+C01048,17-07-2021,Kerala,Thiruvananthapuram,Theft,Male,27,Pending
+C00690,30-01-2022,Kerala,Thiruvananthapuram,Theft,Other,34,Solved
+C01488,22-08-2022,Tamil Nadu,Chennai,Kidnapping,Female,31,Solved
+C01852,08-01-2025,Delhi,New Delhi,Theft,Male,8,Solved
+C00741,09-04-2022,Maharashtra,Mumbai City,Burglary,Male,35,Pending
+C01866,30-12-2025,Kerala,Kozhikode,Assault,Male,23,Solved
+C00315,15-05-2025,Karnataka,Dakshina Kannada,Cybercrime,Female,60,Solved
+C00614,03-07-2022,Delhi,South Delhi,Assault,Female,27,Solved
+C01881,12-04-2023,Delhi,South Delhi,Cybercrime,Male,41,Solved
+C01096,20-06-2024,Delhi,New Delhi,Robbery,Male,26,Solved
+C00478,08-06-2025,Delhi,New Delhi,Assault,Female,50,Pending
+C00166,22-02-2021,Kerala,Ernakulam,Kidnapping,Female,53,Solved
+C00338,07-08-2022,Karnataka,Bengaluru Urban,Assault,Female,22,Solved
+C00188,21-03-2021,Telangana,Hyderabad,Assault,Female,46,Pending
+C00775,12-02-2022,Kerala,Ernakulam,Theft,Male,42,Solved
+C01945,22-07-2025,Maharashtra,Pune,Theft,Male,48,Solved
+C00254,19-09-2021,Karnataka,Dakshina Kannada,Kidnapping,Male,76,Solved
+C00667,03-07-2025,Kerala,Thiruvananthapuram,Fraud,Male,9,Solved
+C01443,23-01-2021,Karnataka,Dakshina Kannada,Assault,Female,30,Pending
+C01139,22-03-2022,Telangana,Warangal,Theft,Male,30,Solved
+C00078,08-09-2025,Maharashtra,Pune,Burglary,Female,42,Pending
+C01535,25-08-2021,Telangana,Hyderabad,Burglary,Female,15,Solved
+C01653,16-02-2021,Tamil Nadu,Coimbatore,Burglary,Male,29,Solved
+C01051,18-02-2021,Karnataka,Dakshina Kannada,Cybercrime,Male,10,Pending
+C00673,21-12-2025,Kerala,Ernakulam,Cybercrime,Female,26,Pending
+C00297,09-06-2021,Kerala,Kozhikode,Cybercrime,Female,21,Solved
+C01377,19-08-2021,Telangana,Hyderabad,Robbery,Male,31,Pending
+C00586,13-03-2021,Maharashtra,Pune,Burglary,Male,64,Solved
+C01669,19-05-2022,Kerala,Ernakulam,Cybercrime,Male,20,Solved
+C01729,14-04-2022,Telangana,Hyderabad,Assault,Female,59,Solved
+C01388,07-11-2023,Delhi,New Delhi,Assault,Male,45,Pending
+C01722,09-02-2024,Kerala,Thiruvananthapuram,Assault,Female,63,Solved
+C00495,29-05-2024,Kerala,Kozhikode,Robbery,Male,41,Solved
+C00195,24-10-2021,Kerala,Ernakulam,Theft,Male,63,Solved
+C01353,04-05-2025,Telangana,Hyderabad,Kidnapping,Male,61,Pending
+C01223,18-02-2022,Karnataka,Mysuru,Burglary,Male,36,Solved
+C00293,23-02-2025,Telangana,Warangal,Theft,Male,49,Pending
+C00158,23-03-2022,Delhi,New Delhi,Assault,Unknown,31,Solved
+C00410,18-08-2024,Kerala,Thiruvananthapuram,Assault,Male,38,Solved
+C00108,09-07-2023,Maharashtra,Mumbai City,Cybercrime,Male,21,Pending
+C01674,11-05-2023,Karnataka,Bengaluru Urban,Burglary,Female,46,Solved
+C00934,31-12-2025,Maharashtra,Pune,Theft,Male,25,Pending
+C00324,11-05-2025,Tamil Nadu,Madurai,Assault,Male,30,Solved
+C01998,03-07-2024,Telangana,Warangal,Fraud,Female,46,Solved
+C00372,10-09-2021,Tamil Nadu,Chengalpattu,Cybercrime,Male,26,Solved
+C01728,06-05-2022,Maharashtra,Pune,Assault,Male,24,Pending
+C00657,24-08-2024,Tamil Nadu,Coimbatore,Robbery,Male,62,Pending
+C00417,26-09-2024,Tamil Nadu,Coimbatore,Robbery,Male,28,Solved
+C01985,03-11-2025,Telangana,Warangal,Fraud,Other,33,Solved
+C00394,28-10-2023,Telangana,Warangal,Burglary,Female,24,Solved
+C01378,18-10-2022,Delhi,South Delhi,Assault,Male,26,Solved
+C01336,13-08-2022,Karnataka,Dakshina Kannada,Assault,Male,63,Solved
+C01919,21-02-2023,Telangana,Warangal,Fraud,Female,25,Solved
+C01260,20-02-2023,Telangana,Hyderabad,Fraud,Male,13,Solved
+C01197,05-11-2024,Karnataka,Bengaluru Urban,Cybercrime,Male,27,Solved
+C01974,27-05-2021,Maharashtra,Pune,Fraud,Female,9,Solved
+C01999,06-07-2021,Delhi,New Delhi,Theft,Unknown,16,Solved
+C00068,05-10-2024,Delhi,South Delhi,Burglary,Female,14,Solved
+C00202,06-04-2025,Telangana,Warangal,Robbery,Female,41,Solved
+C01505,11-12-2023,Tamil Nadu,Chennai,Fraud,Female,59,Solved
+C00547,02-01-2022,Karnataka,Bengaluru Urban,Cybercrime,Male,16,Solved
+C00792,03-02-2024,Kerala,Kozhikode,Robbery,Male,63,Solved
+C00409,12-12-2021,Telangana,Hyderabad,Cybercrime,Female,48,Solved
+C00187,14-06-2021,Maharashtra,Nagpur,Fraud,Male,76,Solved
+C00031,06-02-2025,Karnataka,Bengaluru Urban,Kidnapping,Female,35,Solved

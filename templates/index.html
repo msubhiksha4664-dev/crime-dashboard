@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crime Dashboard</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <nav>
+  <div class="logo">⚖️<h2>Crime Report</h2><small>Data for a Safer Society</small></div>
+  <a href="#overview">🏠 Dashboard</a>
+  <a href="#data">📊 Crime Data</a>
+  <a href="#analysis">🔍 Analysis</a>
+  <a href="#records">🗂️ Records</a>
+</nav>
+  <main>
+    <header id="overview">
+  <span class="chip">👤 Welcome, Admin</span>
+  <h1>Crime <span>Report</span></h1>
+  <p>Track • Analyze • Prevent</p>
+  <small>Sample Data</small>
+</header>
+
+    <div id="data" class="bar">
+      <input type="file" id="file" accept=".csv,.xlsx">
+      <button id="uploadButton">Upload and Clean</button>
+    </div>
+    <p id="message"></p>
+    <div class="scroll"><table id="preview"></table></div>
+
+    <div class="bar">
+      <select id="State"></select>
+      <select id="District"></select>
+      <select id="Year"></select>
+      <select id="Crime_Type"></select>
+      <input id="search" placeholder="Search cases">
+      <input id="population" type="number" min="1" placeholder="Population of area">
+      <button id="reportButton">Download Report</button>
+    </div>
+
+    <div class="cards">
+      <div class="card blue">Total Cases<b id="total"></b></div>
+      <div class="card green">Solved Cases<b id="solved"></b></div>
+      <div class="card red">Pending Cases<b id="pending"></b></div>
+      <div class="card purple">Most Reported<b id="top"></b></div>
+      <div class="card blue">Crime Rate per 1,00,000<b id="rate">-</b></div>
+      <div class="card purple">Crime Trend<b id="trend"></b></div>
+    </div>
+
+    <div id="analysis" class="charts">
+      <div class="box"><h3>Crime Types</h3><canvas id="typeChart"></canvas></div>
+      <div class="box"><h3>Year-wise Trend</h3><canvas id="yearChart"></canvas></div>
+      <div class="box"><h3>Case Status</h3><canvas id="statusChart"></canvas></div>
+      <div class="box"><h3>Month-wise Cases</h3><canvas id="monthChart"></canvas></div>
+      <div class="box"><h3>Victim Gender</h3><canvas id="genderChart"></canvas></div>
+      <div class="box"><h3>Victim Age Group</h3><canvas id="ageChart"></canvas></div>
+      <div class="box"><h3>State-wise Cases</h3><canvas id="stateChart"></canvas></div>
+      <div class="box"><h3>Top 10 Districts</h3><canvas id="districtChart"></canvas></div>
+      <div class="box"><h3>Pending Cases by Crime Type</h3><canvas id="pendingChart"></canvas></div>
+    </div>
+
+    <h3 id="records">Matching Records (first 10)</h3>
+    <div class="scroll"><table id="recordTable"></table></div>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js"></script>
+  <script src="/static/script.js"></script>
+</body>
+</html>
